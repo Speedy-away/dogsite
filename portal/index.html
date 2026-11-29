@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -117,7 +117,7 @@
     <link rel="stylesheet" href="portal-navigation.css?v=compact-account-menu">
     <link rel="stylesheet" href="portal-account.css?v=compact-products">
     <link rel="stylesheet" href="account-download.css?v=1">
-    <script src="account-download.js?v=1" defer></script>
+    <script src="account-download.js?v=2" defer></script>
     <link rel="preload" as="image" href="images/backgrounds/gta-boulevard.png" fetchpriority="high">
 </head>
 <body class="portal-modern auth-mode">
@@ -231,7 +231,7 @@
                                 <input class="dashboard-input" id="consoleAccountUsername" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="128" required>
                                 <label for="consoleAccountPassword">Password</label>
                                 <input class="dashboard-input" id="consoleAccountPassword" type="password" autocomplete="off" maxlength="256" required>
-                                <button class="dashboard-button secondary" id="consoleAccountDownload" type="submit" disabled><i class="fas fa-download" aria-hidden="true"></i> Download account.json</button>
+                                <label><input id="consoleAccountDeviceBinding" type="checkbox" required> Allow RDR2 Premium to send a generated PS4 installation ID to Proudly when I sign in.</label><button class="dashboard-button secondary" id="consoleAccountDownload" type="submit" disabled><i class="fas fa-download" aria-hidden="true"></i> Download account.json</button>
                                 <p class="dashboard-message" id="consoleAccountStatus" role="status" aria-live="polite"></p>
                             </form>
                             <noscript><p class="dashboard-message">Enable JavaScript to generate account.json locally in your browser.</p></noscript>

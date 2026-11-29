@@ -62,6 +62,7 @@ async function main() {
         assert.equal(await page.evaluate(() => document.querySelector('#dashboardRedeemForm').compareDocumentPosition(document.querySelector('#consoleAccountForm')) & Node.DOCUMENT_POSITION_FOLLOWING), 4);
         await button.click();
         assert.equal(await page.evaluate(() => window.accountBlobUrls.created), 0);
+        await page.locator('#consoleAccountDeviceBinding').check();
         const username = 'console_fixture_العربية';
         const password = ' fake_"quote"\\slash_秘密_🔑 ';
         await user.fill('  ' + username + '  ');
@@ -71,7 +72,7 @@ async function main() {
         const download = await pending;
         assert.equal(download.suggestedFilename(), 'account.json');
         const payload = fs.readFileSync(await download.path(), 'utf8');
-        assert.deepEqual(JSON.parse(payload), { username, password });
+        assert.deepEqual(JSON.parse(payload), { username, password, ps4_device_binding: true });
         assert.equal(await pass.inputValue(), '');
         assert.match(await page.locator('#consoleAccountStatus').textContent(), /Download started/);
         await page.waitForFunction(() => window.accountBlobUrls.released === 1);

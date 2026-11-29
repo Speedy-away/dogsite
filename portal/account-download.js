@@ -5,6 +5,7 @@
     if (!form) return;
     const username = document.getElementById('consoleAccountUsername');
     const password = document.getElementById('consoleAccountPassword');
+    const deviceBinding = document.getElementById('consoleAccountDeviceBinding');
     const button = document.getElementById('consoleAccountDownload');
     const status = document.getElementById('consoleAccountStatus');
     const urls = new Set();
@@ -42,11 +43,11 @@
         if (!secret.trim() || /[\x00-\x1f\x7f]/.test(secret) || bytes.encode(secret).length > 256) {
             password.setCustomValidity('Enter a password of up to 256 UTF-8 bytes, without control characters.');
         }
-        if (!form.reportValidity()) return;
+        if (!form.reportValidity() || !deviceBinding.checked) return;
         let url;
         let link;
         try {
-            const file = new Blob([JSON.stringify({ username: name, password: secret }, null, 2) + '\n'], {
+            const file = new Blob([JSON.stringify({ username: name, password: secret, ps4_device_binding: true }, null, 2) + '\n'], {
                 type: 'application/json;charset=utf-8'
             });
             url = URL.createObjectURL(file);
