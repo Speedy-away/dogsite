@@ -113,7 +113,7 @@ const additionalCards = {
   console: ['Console', 'PlayStation 4 catalog'],
   'console-gta5': ['GTA 5', 'PlayStation 4 · Coming soon'],
   'console-rdr2': ['Red Dead Redemption 2', 'Scooby PS4 v1.0.0 Beta'],
-  'console-r6': ['Rainbow Six Siege', 'Scooby PS4 v1.0.3 · Released'],
+  'console-r6': ['Rainbow Six Siege', 'Scooby PS4 v1.0.4 · Released'],
   'console-scooby-manager': ['Scooby Manager', 'File and download manager · PS4'],
   'console-fortnite': ['Fortnite', 'PlayStation 4 · Coming soon'],
   'console-overwatch': ['Overwatch', 'Scooby PS4 v1.0.0 · Beta'],
@@ -159,7 +159,7 @@ for (const card of Object.values(cards)) {
     card.label + ': ' + card.lines.join(' ') + ' ' + card.subtitle;
 }
 
-cards['console-r6'].version = 'v1.0.3';
+cards['console-r6'].version = 'v1.0.4';
 cards['console-rdr2'].version = 'v1.0.0';
 
 function cardFor(file) {

@@ -3,34 +3,29 @@
   "platform": "ps4",
   "game": "r6",
   "product": "ScoobyR6",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "channel": "release",
   "title_id": "CUSA01788",
-  "app_version": "03.71",
+  "app_version": "03.75",
   "stable_release_ready": false,
   "on_console_tested": false,
-  "url": "https://scoobyp98.github.io/scooby-manager-update/games/r6/sprx/1.0.3/bd21d6efe50d/ScoobyR6.sprx",
-  "bytes": 5553376,
-  "sha256": "bd21d6efe50de076138e5571a304b78cbc708f70abdc18c90540784b19f2f962",
+  "url": "https://scoobymenu.cc/console/downloads/r6/1.0.4/e3071e67cbc1/ScoobyR6.sprx",
+  "bytes": 5318384,
+  "sha256": "e3071e67cbc14fd2e65e12027b0dec4fc4b2619f0e496739f018d0e727538ad0",
   "resources_url": "https://scoobyp98.github.io/scooby-manager-update/games/r6/downloads/catalog.json",
   "files": [
     {
       "name": "ScoobyR6.sprx",
-      "bytes": 5553376,
-      "sha256": "bd21d6efe50de076138e5571a304b78cbc708f70abdc18c90540784b19f2f962",
-      "url": "https://scoobyp98.github.io/scooby-manager-update/games/r6/sprx/1.0.3/bd21d6efe50d/ScoobyR6.sprx"
-    },
-    {
-      "name": "ScoobyR6-CUSA01788-03.71.zip",
-      "sha256": "022022f5445a9c04348478d957611456bcb190d82692dd0bcafbff42deb23cda",
-      "bytes": 3120788,
-      "url": "https://scoobyp98.github.io/scooby-manager-update/games/r6/sprx/1.0.3/bd21d6efe50d/ScoobyR6-CUSA01788-03.71.zip"
+      "bytes": 5318384,
+      "sha256": "e3071e67cbc14fd2e65e12027b0dec4fc4b2619f0e496739f018d0e727538ad0",
+      "url": "https://scoobymenu.cc/console/downloads/r6/1.0.4/e3071e67cbc1/ScoobyR6.sprx"
     },
     {
       "name": "ScoobyR6-PS4.zip",
-      "url": "https://scoobymenu.cc/console/downloads/r6/1.0.3/bd21d6efe50d/ScoobyR6-PS4.zip",
-      "bytes": 3144617,
-      "sha256": "0976398fe5a48a2e884c5e66ad38c3e6146b95b1f6b9c05eeb6f68fdb4ca25c0"
+      "bytes": 2805661,
+      "sha256": "c85e01d6ff24ce1d0fdd90bf87a3e1c142e7f524f27a6901c15264b0302a7b5e",
+      "url": "https://scoobymenu.cc/console/downloads/r6/1.0.4/e3071e67cbc1/ScoobyR6-PS4.zip"
     }
-  ]
+  ],
+  "minimum_version": "1.0.4"
 }

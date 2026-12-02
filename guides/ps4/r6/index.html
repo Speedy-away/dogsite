@@ -57,14 +57,14 @@
 <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/guides/#console">Console guides</a><span aria-hidden="true">/</span><span>PlayStation 4</span></nav>
 <h1>Rainbow Six Siege PS4 setup</h1><p class="article-intro">Free to use. No Premium purchase or account login is required.</p>
 <nav aria-label="On this page"><a href="#installation">Install</a> · <a href="#free">Free</a> · <a href="#menu-controls">Controls</a> · <a href="#help">Help</a></nav>
-<section class="guide-card" id="requirements"><h2>Before you start</h2><p>You need a GoldHEN-capable PS4, FTP access and the supported game below.</p><p><strong>EU title ID:</strong> <code>CUSA01788</code> · <strong>Game version:</strong> <code>03.71</code></p><p>Check your installed game's title ID and version before downloading. Get the <strong>Release ZIP</strong> from the <a href="/console/products/r6/">Rainbow Six Siege PS4 page</a>.</p></section>
+<section class="guide-card" id="requirements"><h2>Before you start</h2><p>You need a GoldHEN-capable PS4, FTP access and the supported game below.</p><p><strong>EU title ID:</strong> <code>CUSA01788</code> · <strong>Game version:</strong> <code>03.75</code></p><p>Check your installed game's title ID and version before downloading. Get the <strong>Release ZIP</strong> from the <a href="/console/products/r6/">Rainbow Six Siege PS4 page</a>.</p></section>
 <section class="guide-card" id="installation"><h2>1. Install the release ZIP</h2><ol>
 <li>Close Rainbow Six Siege completely and extract the ZIP on your PC.</li>
-<li>Using FTP, copy the ZIP's <strong>GoldHEN</strong> and <strong>Scooby</strong> folders into <code>/data/</code> on the PS4. The plugin should be here:<pre><code>/data/GoldHEN/plugins/ScoobyR6.sprx</code></pre></li>
+<li>Using FTP, copy <code>ScoobyR6.sprx</code> to:<pre><code>/data/GoldHEN/plugins/ScoobyR6.sprx</code></pre></li>
 <li>Edit <code>/data/GoldHEN/plugins.ini</code>. Add or merge this entry, keeping your other games' entries:<pre><code>[CUSA01788]
 /data/GoldHEN/plugins/ScoobyR6.sprx</code></pre>Keep one active entry for this plugin; remove its older duplicate entry if needed.</li>
-<li>For the Scooby notification logo, copy the ZIP's <strong>user</strong> folder to the PS4 filesystem root <code>/</code>. The logo belongs under <code>/user/data/Scooby/assets/notification/</code>.</li>
-<li>In GoldHEN, open <strong>Plugin Settings → Enable Plugins</strong>. Start Rainbow Six Siege.</li></ol><p>When updating, keep your existing <code>/data/Scooby/account.json</code> and settings. Merge <code>plugins.ini</code>; do not replace all its entries.</p></section>
+
+<li>In GoldHEN, open <strong>Plugin Settings → Enable Plugins</strong>. Start Rainbow Six Siege.</li></ol><p>The ZIP also includes a blank <code>Scooby/account.example.json</code>; Free does not require account setup.</p><p>When updating, keep your existing <code>/data/Scooby/account.json</code> and settings. Merge <code>plugins.ini</code>; do not replace all its entries.</p></section>
 <section class="guide-card" id="free"><h2>2. Use Free</h2><p>Start the game after installation. Rainbow Six Siege is free-only; you do not need to enter a username or password.</p><p>The menu may create a blank <code>/data/Scooby/account.json</code>. You can leave it blank for Free.</p></section>
 
 <section class="guide-card" id="menu-controls"><h2>3. Open the menu</h2><p>Press <kbd>R1</kbd> + <kbd>Square</kbd> to open or close Scooby.</p><p><strong>D-pad:</strong> navigate · <strong>X:</strong> select · <strong>O:</strong> back.</p></section>
