@@ -1,5 +1,13 @@
 // Metadata for the PC / Console catalogs and their newly added pages.
 const entries = [
+  ['console/products/gta6/index.html', 'GTA 6 PS5 Mod Menu — Coming Soon | Scooby', 'The Scooby GTA 6 mod menu for Grand Theft Auto VI is coming soon to PlayStation 5.', [
+    'GTA 6 mod menu', 'GTA 6 mods', 'GTA 6 PS5 mod menu', 'GTA 6 PS5 mods',
+    'Grand Theft Auto VI mod menu', 'Grand Theft Auto VI mods', 'GTA VI console mods',
+    'GTA 6 console mods', 'GTA 6 console mod menu', 'GTA VI PS5 mod menu',
+    'Grand Theft Auto 6 PS5 mods', 'Grand Theft Auto VI PlayStation 5 mod menu', 'PlayStation 5 mods',
+    'Scooby GTA 6', 'Scooby GTA 6 mod menu', 'GTA 6 PS5 mod menu release status', 'mod menu release status',
+    'GTA 6', 'Grand Theft Auto VI', 'PS5', 'PlayStation 5', 'Scooby Console', 'coming soon',
+  ].join(', ')],
   ['console/index.html', 'Scooby PS4 Mod Menus, Apps & Release Status', 'Explore Red Dead Redemption 2, Rainbow Six Siege and Overwatch Beta for PlayStation 4. Find product details, available downloads and Scooby Manager.', 'Scooby Console, PS4 mod menus, PlayStation 4 apps, Red Dead Redemption 2 PS4, Rainbow Six Siege PS4, Overwatch PS4 Beta, Scooby Manager, GTA 5 PS4 release, Fortnite PS4'],
   ['console/products/gta5/index.html', 'GTA 5 PS4 Mod Menu — Shared Premium Plus Key - Scooby', 'GTA 5 Premium Plus includes PC and PS4 for $30 with one shared lifetime key. The PS4 edition is coming soon; Legacy and Enhanced are available on PC.', 'GTA 5 PS4 mod menu, GTA V PS4, PlayStation 4 GTA 5, GTA 5 Premium Plus, GTA 5 PC and PS4, GTA 5 shared key, Premium Plus lifetime license, Scooby GTA 5 PS4, GTA 5 PS4 coming soon'],
   ['console/products/rdr2/features/index.html', 'RDR2 PS4 v1.0.6 Beta Features | Scooby', 'Search the full Scooby RDR2 PS4 v1.0.6 Beta catalogue: self, outfits, weapons, ESP, teleport, vehicles, bodyguards, pets, world and recovery controls.', 'RDR2 PS4 features, Scooby RDR2 v1.0.6 Beta, PlayStation 4, player ESP, NPC ESP, outfits, teleport, bodyguards, pets, weapons, world, recovery, Free Premium setup'],

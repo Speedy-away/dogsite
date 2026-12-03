@@ -164,6 +164,10 @@ cards['console-rdr2'].version = 'v1.0.0';
 
 function cardFor(file) {
   file = file.replace(/\\/g, '/');
+  if (file === 'console/products/gta6/index.html') {
+    return { ...cards.console, id: 'console-gta6', path: '/console/assets/images/gta-6.png',
+      width: 1280, height: 720, alt: 'Grand Theft Auto VI artwork.' };
+  }
   let id = 'home';
   if (file === 'console/products/call-of-duty/index.html') id = 'console';
   else if (file.startsWith('console/')) id = file.startsWith('console/products/') ? 'console-' + file.split('/')[2] : 'console';

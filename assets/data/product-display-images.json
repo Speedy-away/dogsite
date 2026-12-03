@@ -5,8 +5,10 @@
     "console/products/call-of-duty/index.html",
     "console/products/fortnite/index.html",
     "console/products/gta5/index.html",
+    "console/products/gta6/index.html",
     "console/products/overwatch/index.html",
     "console/products/r6/index.html",
+    "console/products/rdr2/features/index.html",
     "console/products/rdr2/index.html",
     "console/products/scooby-manager/index.html",
     "download/index.html",
@@ -3637,6 +3639,38 @@
           "width": 960,
           "height": 540,
           "bytes": 97826
+        }
+      ]
+    },
+    "/console/assets/images/gta-6.png": {
+      "width": 1280,
+      "height": 720,
+      "bytes": 365236,
+      "sha256": "e3712c4fbd4950c369a0c95b8a7e196ddbf276aa2124c26fbc8f74f81cfbcc26",
+      "variants": [
+        {
+          "src": "/assets/images/display/gta-6-3d6186122c78-320.webp",
+          "width": 320,
+          "height": 180,
+          "bytes": 21774
+        },
+        {
+          "src": "/assets/images/display/gta-6-3d6186122c78-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 65754
+        },
+        {
+          "src": "/assets/images/display/gta-6-3d6186122c78-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 123428
+        },
+        {
+          "src": "/assets/images/display/gta-6-3d6186122c78-1280.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 217010
         }
       ]
     }
