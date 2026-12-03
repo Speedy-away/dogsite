@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "platform": "ps4",
+  "game": "rdr2",
+  "product": "ScoobyRDR2",
+  "version": "1.1.2",
+  "channel": "beta",
+  "title_id": "CUSA08519",
+  "app_version": "01.32",
+  "stable_release_ready": false,
+  "on_console_tested": false,
+  "url": "https://scoobyp98.github.io/scooby-manager-update/games/rdr2/sprx/1.1.2/fc07ef59b0cb/ScoobyRDR2.sprx",
+  "bytes": 7149392,
+  "sha256": "fc07ef59b0cb06360e67b9d643a545abb48225a734b43d549233724b8dd86631",
+  "resources_url": "https://scoobyp98.github.io/scooby-manager-update/games/rdr2/downloads/catalog.json",
+  "files": [
+    {
+      "name": "ScoobyRDR2.sprx",
+      "bytes": 7149392,
+      "sha256": "fc07ef59b0cb06360e67b9d643a545abb48225a734b43d549233724b8dd86631",
+      "url": "https://scoobyp98.github.io/scooby-manager-update/games/rdr2/sprx/1.1.2/fc07ef59b0cb/ScoobyRDR2.sprx"
+    },
+    {
+      "name": "ScoobyPS4-Resources.zip",
+      "sha256": "d41b444d1187eb52baa60bf3d78b35ec8ab83a9c3169a8b5ec73dce37e54265b",
+      "bytes": 552760,
+      "url": "https://scoobyp98.github.io/scooby-manager-update/games/rdr2/sprx/1.1.2/fc07ef59b0cb/ScoobyPS4-Resources.zip"
+    },
+    {
+      "name": "ScoobyRDR2-PS4.zip",
+      "bytes": 4328106,
+      "sha256": "d6f527e38f0945a8f6ac61196eb77a51c842d66e5952c9728b0ae565fbc14cee",
+      "url": "https://scoobyp98.github.io/scooby-manager-update/games/rdr2/sprx/1.1.2/fc07ef59b0cb/ScoobyRDR2-PS4.zip"
+    }
+  ],
+  "minimum_version": "1.1.2",
+  "version_label": "1.1.2 Beta",
+  "validation": {
+    "schema": 1,
+    "game": "rdr2",
+    "version": "1.1.2",
+    "bytes": 7149392,
+    "sha256": "fc07ef59b0cb06360e67b9d643a545abb48225a734b43d549233724b8dd86631",
+    "companions": [
+      {
+        "name": "ScoobyPS4-Resources.zip",
+        "sha256": "d41b444d1187eb52baa60bf3d78b35ec8ab83a9c3169a8b5ec73dce37e54265b",
+        "bytes": 552760
+      },
+      {
+        "name": "ScoobyRDR2-PS4.zip",
+        "bytes": 4328106,
+        "sha256": "d6f527e38f0945a8f6ac61196eb77a51c842d66e5952c9728b0ae565fbc14cee"
+      }
+    ],
+    "source_sha256": "6026e93776914c5b4e784f81a54acb1f75ea9d46a67e94d8a080596782f217a9",
+    "static_checks_passed": true,
+    "host_checks_passed": true,
+    "on_console_tested": false,
+    "checked_utc": "2026-12-03T11:11:15.937Z"
+  }
+}

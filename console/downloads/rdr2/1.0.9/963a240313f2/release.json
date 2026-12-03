@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "platform": "ps4",
+  "game": "rdr2",
+  "product": "ScoobyRDR2",
+  "version": "1.0.9",
+  "channel": "beta",
+  "title_id": "CUSA08519",
+  "app_version": "01.32",
+  "stable_release_ready": false,
+  "on_console_tested": false,
+  "url": "https://scoobymenu.cc/console/downloads/rdr2/1.0.9/963a240313f2/ScoobyRDR2.sprx",
+  "bytes": 6768704,
+  "sha256": "963a240313f2c389d2f3cf4be82ac3c0ae80238a6334fadc623974e707f36ecb",
+  "resources_url": "https://scoobyp98.github.io/scooby-manager-update/games/rdr2/downloads/catalog.json",
+  "files": [
+    {
+      "name": "ScoobyRDR2.sprx",
+      "url": "https://scoobymenu.cc/console/downloads/rdr2/1.0.9/963a240313f2/ScoobyRDR2.sprx",
+      "bytes": 6768704,
+      "sha256": "963a240313f2c389d2f3cf4be82ac3c0ae80238a6334fadc623974e707f36ecb"
+    },
+    {
+      "name": "ScoobyPS4-Resources.zip",
+      "url": "https://scoobymenu.cc/console/downloads/rdr2/1.0.9/963a240313f2/ScoobyPS4-Resources.zip",
+      "bytes": 552767,
+      "sha256": "8b5d63d8a0f128f247a001c65c8b28c3c5b28721b83a6e589734425df1b4f37e"
+    },
+    {
+      "name": "ScoobyRDR2-PS4.zip",
+      "url": "https://scoobymenu.cc/console/downloads/rdr2/1.0.9/963a240313f2/ScoobyRDR2-PS4.zip",
+      "bytes": 3598199,
+      "sha256": "871eb6bcf81b7b78385e41775b7157e76ee918a37a4909c1a6754031f8fdf8f9"
+    }
+  ],
+  "minimum_version": "1.0.3",
+  "version_label": "1.0.9 Beta",
+  "title_ids": [
+    "CUSA08519",
+    "CUSA03041"
+  ]
+}

@@ -1,0 +1,525 @@
+# RDR2 v1.1.2 Beta: unfinished work
+
+This release does not establish complete Zark/Ozark parity or physical PS4 acceptance. The static census covers847 declarations across117 donor source files. Counts describe declarations, not a completion percentage or independent feature count.
+
+The current audit has126 missing/partial rows,360 open semantic reviews,21 unresolved scope/platform/conditional rows,119 reviewed rows and220 structural/state rows. Global Ozark-user exclusion is the one user-excluded item and is not a task to finish.
+
+Eight water roles remain unqualified. Named-translation parsing is implemented, but file management, launch defaults and UI activation remain unfinished. Private Online ownership, genuine peer/Rockstar-ID/name backends and late text/tick qualification also remain open. Documented core-duration, scale and health-clamp adaptations are distinguished from literal source recipes.
+
+All unclosed declarations are listed below. Historical crash/kick/service-abuse dispositions are scope-review records, not implementation promises or new authorization. Physical effects, replication, frame time and end-to-end updater installation require separate console acceptance.
+
+## Missing or partial recipes (126)
+
+- `main/misc:91` — Bypass Profanity Filter (missing-qualified-backend).
+- `main/network/account/ip_spoofing:70` — Custom Input (missing-qualified-backend).
+- `main/network/account/ip_spoofing:83` — Reset to Default (missing-qualified-backend).
+- `main/network/account/ip_spoofing:87` — Save to Config (missing-qualified-backend).
+- `main/network/account/ip_spoofing:92` —  (missing-qualified-backend).
+- `main/network/account/ip_spoofing:98` — Take Two Interactive (missing-qualified-backend).
+- `main/network/account/name_changer:106` — Color (missing-qualified-backend).
+- `main/network/account/name_changer:110` — Style (missing-qualified-backend).
+- `main/network/account/name_changer:114` —  (missing-qualified-backend).
+- `main/network/account/name_changer:90` — Custom Input (missing-qualified-backend).
+- `main/network/account/name_changer:94` — Reset to Default (missing-qualified-backend).
+- `main/network/account/name_changer:98` — Save to Config (missing-qualified-backend).
+- `main/network/account/rank_spoofing:43` — Custom Input (missing-qualified-backend).
+- `main/network/account/rank_spoofing:49` — Reset to Default (missing-qualified-backend).
+- `main/network/account/rank_spoofing:56` — Save to Config (missing-qualified-backend).
+- `main/network/account/rank_spoofing:60` —  (missing-qualified-backend).
+- `main/network/account/rank_spoofing:65` — Hacker (missing-qualified-backend).
+- `main/network/account/rid_spoofing:34` — Custom Input (missing-qualified-backend).
+- `main/network/account/rid_spoofing:43` — Reset to Default (missing-qualified-backend).
+- `main/network/account/rid_spoofing:47` — Save to Config (missing-qualified-backend).
+- `main/network/account/rid_spoofing:52` —  (missing-qualified-backend).
+- `main/network/account/role_booster:55` — Moonshine Booster (missing-qualified-backend).
+- `main/network/account/role_booster:60` — Trader Booster (missing-qualified-backend).
+- `main/network/account/role_booster:81` — Spoof Max Role (missing-qualified-backend).
+- `main/network/account/treasure:215` — Infinite Treasure Maps (missing-qualified-backend).
+- `main/network/account/treasure:219` — Infinite Inventory (partial-modern-counterpart).
+- `main/network/account/treasure:234` — Auto Sell Coin Set (missing-qualified-backend).
+- `main/network/friends/selected_friend:19` — Join Player (missing-qualified-service-backend).
+- `main/network/friends/selected_friend:25` — Invite to Session (missing-qualified-service-backend).
+- `main/network/friends/selected_friend:37` — Invite Me (missing-qualified-service-backend).
+- `main/network/friends/selected_friend:55` — Force Join (missing-qualified-service-backend).
+- `main/network/join_player:63` — Cancel (missing-qualified-service-backend).
+- `main/network/join_player:66` —  (missing-qualified-service-backend).
+- `main/network/join_player:86` —  (missing-qualified-service-backend).
+- `main/network/message/network_message_presets:20` — Send IP (missing-qualified-service-backend).
+- `main/network/message/network_message_presets:44` — Advertisement (missing-qualified-service-backend).
+- `main/network/message/network_message_presets:51` — Mock Shit Cheat (missing-qualified-service-backend).
+- `main/network/message/network_message_presets:58` — I boke up wif my X gurl (missing-qualified-service-backend).
+- `main/network/message/network_message_presets:65` — Cool Stream (missing-qualified-service-backend).
+- `main/network/message/network_message_presets:72` — Ozark #1 (missing-qualified-service-backend).
+- `main/network/message/network_message_presets:79` — Enjoy the Crash (missing-qualified-service-backend).
+- `main/network/message/network_message_presets:86` — Your crash sucks (missing-qualified-service-backend).
+- `main/network/message/network_message_presets:93` — Big brain time (missing-qualified-service-backend).
+- `main/network/message/network_message_save_load:42` — Dynamic row (missing-qualified-service-backend).
+- `main/network/message/network_message_save_load:71` — + Add Message (missing-qualified-service-backend).
+- `main/network/nasty/nasty:196` — Fake Socialclub Notification (missing-qualified-service-backend).
+- `main/network/network_message:105` — Color (missing-qualified-service-backend).
+- `main/network/network_message:109` — Style (missing-qualified-service-backend).
+- `main/network/network_message:113` — Send (missing-qualified-service-backend).
+- `main/network/network_message:95` — Message Type (missing-qualified-service-backend).
+- `main/network/network_message:99` —  (missing-qualified-service-backend).
+- `main/network/network_weather:19` — Rainbow (missing-qualified-backend).
+- `main/network/network_weather:27` — Dynamic row (missing-qualified-backend).
+- `main/network/overseer:102` — Enable Overseer (missing-qualified-service-backend).
+- `main/network/overseer/selected_overseer:101` — Block RID Joining (missing-qualified-service-backend).
+- `main/network/overseer/selected_overseer:107` — Blacklist (missing-qualified-service-backend).
+- `main/network/overseer/selected_overseer:121` — ~e~Delete (missing-qualified-service-backend).
+- `main/network/overseer/selected_overseer:130` — Join Session (missing-qualified-service-backend).
+- `main/network/overseer/selected_overseer:136` — Invite to Session (missing-qualified-service-backend).
+- `main/network/overseer/selected_overseer:148` — Invite Me (missing-qualified-service-backend).
+- `main/network/overseer/selected_overseer:168` — Join Me (missing-qualified-service-backend).
+- `main/network/overseer/selected_overseer:76` — Enabled (missing-qualified-service-backend).
+- `main/network/overseer/selected_overseer:81` — Notify (missing-qualified-service-backend).
+- `main/network/overseer/selected_overseer:91` — Explode Loop (missing-qualified-service-backend).
+- `main/network/overseer/selected_overseer:96` — Paralyse (missing-qualified-service-backend).
+- `main/network/presence_results:21` — Search (missing-qualified-service-backend).
+- `main/network/presence/network_presence:156` — Add to Overseer (missing-qualified-service-backend).
+- `main/network/presence/network_presence:162` — Join Session (missing-qualified-service-backend).
+- `main/network/presence/network_presence:173` — Invite to Session (missing-qualified-service-backend).
+- `main/network/presence/network_presence:185` — Invite Me (missing-qualified-service-backend).
+- `main/network/presence/network_presence:209` — Force Join (missing-qualified-service-backend).
+- `main/network/presence/network_presence:218` — test (missing-qualified-service-backend).
+- `main/network/protection/protection:107` — Reports (missing-qualified-backend).
+- `main/network/protection/protection:111` — Particles (missing-qualified-backend).
+- `main/network/protection/protection:118` — Attachment (missing-qualified-backend).
+- `main/network/protection/protection:122` — Clone (missing-qualified-backend).
+- `main/network/protection/protection:127` — Malicious Entities (missing-qualified-backend).
+- `main/network/protection/protection:135` — Notify Joining (missing-qualified-backend).
+- `main/network/protection/protection:139` — Rockstar Message (missing-qualified-backend).
+- `main/network/protection/protection:143` — Crew Message (missing-qualified-backend).
+- `main/network/protection/protection:147` — Force Join (missing-qualified-backend).
+- `main/network/protection/protection:151` — Joining (missing-qualified-backend).
+- `main/network/protection/protection:56` — Fake Lag (missing-qualified-backend).
+- `main/network/protection/protection:76` — Redirect Attacks (missing-qualified-backend).
+- `main/network/protection/protection:83` — Give Control (missing-qualified-backend).
+- `main/network/protection/protection:87` — Clock (missing-qualified-backend).
+- `main/network/protection/protection:91` — Weather (missing-qualified-backend).
+- `main/network/protection/reactions/selected_event_reaction:51` — Explode (missing-qualified-backend).
+- `main/network/protection/reactions/selected_event_reaction:57` — Crash (missing-qualified-backend).
+- `main/network/protection/reactions/selected_event_reaction:63` — Add to Overseer (missing-qualified-backend).
+- `main/network/recent/selected_recent_player:45` — Add to Permanent List (missing-qualified-service-backend).
+- `main/network/recent/selected_recent_player:50` — Add to Overseer (missing-qualified-service-backend).
+- `main/network/recent/selected_recent_player:56` — Join Player (missing-qualified-service-backend).
+- `main/network/recent/selected_recent_player:62` — Invite to Session (missing-qualified-service-backend).
+- `main/network/recent/selected_recent_player:74` — Invite Me (missing-qualified-service-backend).
+- `main/network/recent/selected_recent_player:94` — Force Join (missing-qualified-service-backend).
+- `main/player:107` — Supercharge Cores (partial-production-recipe).
+- `main/player:112` — Supercharged Cores (partial-production-recipe).
+- `main/player:53` — Fast Health Regeneration (partial-modern-counterpart).
+- `main/player/appearance:45` — Player Scale (partial-production-recipe).
+- `main/player/appearance:51` — Synchronize Scale (missing-session-variant).
+- `main/settings/menu_fonts:15` — Title Font (missing-source-presentation).
+- `main/settings/menu_fonts:19` — Header Font (missing-source-presentation).
+- `main/settings/menu_fonts:23` — Option Font (missing-source-presentation).
+- `main/settings/menu_fonts:27` — Break Font (missing-source-presentation).
+- `main/settings/selected_translation:19` — Load (missing-source-presentation).
+- `main/settings/selected_translation:23` — Delete (missing-source-presentation).
+- `main/settings/selected_translation:30` — Set as Load Default (missing-source-presentation).
+- `main/settings/translations:174` — Update Existing Translation (missing-source-presentation).
+- `main/settings/translations:181` — Reset to English (missing-source-presentation).
+- `main/settings/video_settings:47` — Hide Players (missing-qualified-backend).
+- `main/settings/video_settings:61` — Hide IPs (partial-presentation-recipe).
+- `main/settings/video_settings:65` — Hide Rockstar IDs (partial-presentation-recipe).
+- `main/weapon/gravity:134` — Attraction (partial-production-recipe).
+- `main/weapon/weapons:275` — Give All Weapons (freemode) (missing-session-variant).
+- `main/world/pickups:55` — Delete (partial-production-recipe).
+- `main/world/time:28` — Network Time (missing-qualified-backend).
+- `main/world/water:53` — Water Cycle Depth (missing-qualified-backend).
+- `main/world/water:56` — Water Cycle Fade (missing-qualified-backend).
+- `main/world/water:59` — Water Lightning Depth (missing-qualified-backend).
+- `main/world/water:62` — Water Lightning Fade (missing-qualified-backend).
+- `main/world/water:65` — Deep Water Mod Depth (missing-qualified-backend).
+- `main/world/water:68` — Deep Water Mod Fade (missing-qualified-backend).
+- `main/world/water:71` — God Rays Lerp Start (missing-qualified-backend).
+- `main/world/water:74` — God Rays Lerp End (missing-qualified-backend).
+- `main/world/weather:49` — Network Weather (missing-qualified-backend).
+
+## Open semantic reviews (360)
+
+- `main:267` — Search (semantic-reconciliation-open).
+- `main:70` — Dynamic row (semantic-reconciliation-open).
+- `main/misc:110` — No Idle Kick (semantic-reconciliation-open).
+- `main/misc:87` — Metric Type (semantic-reconciliation-open).
+- `main/misc:95` — Noclip (semantic-reconciliation-open).
+- `main/misc/misc_camera:17` — Freecam (semantic-reconciliation-open).
+- `main/misc/misc_camera:38` — Birds-eye-view (semantic-reconciliation-open).
+- `main/misc/misc_camera:51` — Camera Zoom (semantic-reconciliation-open).
+- `main/misc/misc_display:25` — FPS (semantic-reconciliation-open).
+- `main/misc/misc_display:39` — Position (semantic-reconciliation-open).
+- `main/misc/misc_display:52` — Network Pool (semantic-reconciliation-open).
+- `main/misc/misc_display:65` — Entity Pools (semantic-reconciliation-open).
+- `main/misc/misc_heads_up_display:15` — Disable Minimap (semantic-reconciliation-open).
+- `main/misc/misc_heads_up_display:20` — Disable HUD (semantic-reconciliation-open).
+- `main/network/all/all_nasty:103` — Kill Horse (semantic-reconciliation-open).
+- `main/network/all/all_nasty:108` — Fake Money (semantic-reconciliation-open).
+- `main/network/all/all_nasty:112` — Paralyse (semantic-reconciliation-open).
+- `main/network/all/all_nasty:116` — Bullet Barrage (semantic-reconciliation-open).
+- `main/network/all/all_nasty:66` — Remove All Weapons (semantic-reconciliation-open).
+- `main/network/all/all_nasty:70` — Cage (semantic-reconciliation-open).
+- `main/network/all/all_nasty:87` — Explode Loop (semantic-reconciliation-open).
+- `main/network/all/all_nasty:91` — Explode (semantic-reconciliation-open).
+- `main/network/all/all_nasty:95` — Kill (semantic-reconciliation-open).
+- `main/network/all/all_nasty:99` — Smite (semantic-reconciliation-open).
+- `main/network/all/all_nice:22` — Explosive Ammo (semantic-reconciliation-open).
+- `main/network/all/all_particles:18` — Override Predefined Scale (semantic-reconciliation-open).
+- `main/network/all/all_particles:23` — Looped Particle Runtime (semantic-reconciliation-open).
+- `main/network/all/all_particles:32` — Dynamic row (semantic-reconciliation-open).
+- `main/network/all/all_player_esp:20` — Name (semantic-reconciliation-open).
+- `main/network/all/all_player_esp:24` — Lines (semantic-reconciliation-open).
+- `main/network/all/all_player_esp:28` — 2D (semantic-reconciliation-open).
+- `main/network/all/all_player_esp:33` — 3D Box (semantic-reconciliation-open).
+- `main/network/all/all_player_esp:37` — Player Blips (semantic-reconciliation-open).
+- `main/network/all/all_player_esp:50` — Name Distance Limit (semantic-reconciliation-open).
+- `main/network/all/all_player_esp:55` — Lines Distance Limit (semantic-reconciliation-open).
+- `main/network/all/all_player_esp:64` — [R] Red (semantic-reconciliation-open).
+- `main/network/all/all_player_esp:70` — [G] Green (semantic-reconciliation-open).
+- `main/network/all/all_player_esp:76` — [B] Blue (semantic-reconciliation-open).
+- `main/network/all/all_player_esp:86` — [R] Red (semantic-reconciliation-open).
+- `main/network/all/all_player_esp:92` — [G] Green (semantic-reconciliation-open).
+- `main/network/all/all_player_esp:98` — [B] Blue (semantic-reconciliation-open).
+- `main/network/all/all_players:46` — Show Joining Players (semantic-reconciliation-open).
+- `main/network/all/all_players:50` — Reveal Players (semantic-reconciliation-open).
+- `main/network/all/all_players:67` — Friends (semantic-reconciliation-open).
+- `main/network/all/all_players:71` — Other Players (semantic-reconciliation-open).
+- `main/network/all/all_players:75` — Me (semantic-reconciliation-open).
+- `main/network/all/all_teleport:53` — Teleport to Me (semantic-reconciliation-open).
+- `main/network/all/all_teleport:57` — Teleport to Waypoint (semantic-reconciliation-open).
+- `main/network/all/all_teleport:61` — Teleport up Above (semantic-reconciliation-open).
+- `main/network/all/all_teleport:65` — Teleport to Player (semantic-reconciliation-open).
+- `main/network/nasty/attachments:109` — Detach (You) (semantic-reconciliation-open).
+- `main/network/nasty/attachments:65` — You to Them (semantic-reconciliation-open).
+- `main/network/nasty/attachments:69` — Ped to Them (semantic-reconciliation-open).
+- `main/network/nasty/attachments:75` — Vehicle to Them (semantic-reconciliation-open).
+- `main/network/nasty/attachments:85` — Detach (All Peds) (semantic-reconciliation-open).
+- `main/network/nasty/attachments:97` — Detach (All Vehicles) (semantic-reconciliation-open).
+- `main/network/nasty/attack:105` — Spawn Invincible (semantic-reconciliation-open).
+- `main/network/nasty/attack:114` — Ku Klux Klan (semantic-reconciliation-open).
+- `main/network/nasty/attack:118` — Dynamic row (semantic-reconciliation-open).
+- `main/network/nasty/attack:124` — Ku Klux Klan (semantic-reconciliation-open).
+- `main/network/nasty/attack:128` — Dynamic row (semantic-reconciliation-open).
+- `main/network/nasty/nasty:176` — Explode with Explosive (semantic-reconciliation-open).
+- `main/network/nasty/nasty:201` — Cage (semantic-reconciliation-open).
+- `main/network/nasty/nasty:214` — Remove All Weapons (semantic-reconciliation-open).
+- `main/network/nasty/nasty:218` — Explode (semantic-reconciliation-open).
+- `main/network/nasty/nasty:222` — Explode Loop (semantic-reconciliation-open).
+- `main/network/nasty/nasty:227` — Nearby Explosions (semantic-reconciliation-open).
+- `main/network/nasty/nasty:232` — Kill (semantic-reconciliation-open).
+- `main/network/nasty/nasty:236` — Shoot Head (semantic-reconciliation-open).
+- `main/network/nasty/nasty:240` — Euthanize Mount (semantic-reconciliation-open).
+- `main/network/nasty/nasty:245` — Launch Mount (semantic-reconciliation-open).
+- `main/network/nasty/nasty:254` — Bullet Barrage (semantic-reconciliation-open).
+- `main/network/nasty/nasty:259` — Forcefield (semantic-reconciliation-open).
+- `main/network/nasty/nasty:264` — Set on Fire (semantic-reconciliation-open).
+- `main/network/nasty/nasty:269` — Paralyse (semantic-reconciliation-open).
+- `main/network/nasty/nasty:274` — Hostile Peds (semantic-reconciliation-open).
+- `main/network/nasty/nasty:279` — Hostile Clone (semantic-reconciliation-open).
+- `main/network/nasty/nasty:283` — Smite (semantic-reconciliation-open).
+- `main/network/nasty/nasty:287` — Kill Lobby (Blame) (semantic-reconciliation-open).
+- `main/network/nasty/nasty:291` — Fake Money (semantic-reconciliation-open).
+- `main/network/nasty/nasty:296` — Report (semantic-reconciliation-open).
+- `main/network/nasty/network_particles:19` — Override Predefined Scale (semantic-reconciliation-open).
+- `main/network/nasty/network_particles:25` — Looped Particle Runtime (semantic-reconciliation-open).
+- `main/network/nasty/network_particles:35` — Dynamic row (semantic-reconciliation-open).
+- `main/network/network_spawn:100` — Dogs (semantic-reconciliation-open).
+- `main/network/network_spawn:105` — Sparrows (semantic-reconciliation-open).
+- `main/network/network_spawn:110` — Snakes (semantic-reconciliation-open).
+- `main/network/network_spawn:115` — Males (semantic-reconciliation-open).
+- `main/network/network_spawn:120` — Females (semantic-reconciliation-open).
+- `main/network/network_spawn:125` — Females (semantic-reconciliation-open).
+- `main/network/network_spawn:55` — Spawn with Effect (semantic-reconciliation-open).
+- `main/network/network_spawn:62` — Trains (semantic-reconciliation-open).
+- `main/network/network_spawn:67` — Wagons (semantic-reconciliation-open).
+- `main/network/network_spawn:72` — Boats (semantic-reconciliation-open).
+- `main/network/network_spawn:77` — Stagecoaches (semantic-reconciliation-open).
+- `main/network/network_spawn:82` — Carts (semantic-reconciliation-open).
+- `main/network/network_spawn:87` — Special (semantic-reconciliation-open).
+- `main/network/network_spawn:95` — Alligators (semantic-reconciliation-open).
+- `main/network/network_teleport:107` — Teleport to Me (semantic-reconciliation-open).
+- `main/network/network_teleport:114` — Teleport to Waypoint (semantic-reconciliation-open).
+- `main/network/network_teleport:93` — Teleport to (semantic-reconciliation-open).
+- `main/network/network_vehicle:36` — No vehicle found (semantic-reconciliation-open).
+- `main/network/network_vehicle:41` — Fix Vehicle (semantic-reconciliation-open).
+- `main/network/network_vehicle:47` — Launch (semantic-reconciliation-open).
+- `main/network/network_vehicle:53` — Explode (semantic-reconciliation-open).
+- `main/network/nice/nice:80` — Explosive Ammo (semantic-reconciliation-open).
+- `main/network/nice/nice:86` — Anti Aim (semantic-reconciliation-open).
+- `main/network/nice/nice:92` — Drop Ammo (semantic-reconciliation-open).
+- `main/network/nice/nice:95` — Drop Health (semantic-reconciliation-open).
+- `main/network/player_esp:140` — Name (semantic-reconciliation-open).
+- `main/network/player_esp:145` — Line (semantic-reconciliation-open).
+- `main/network/player_esp:150` — 2D (semantic-reconciliation-open).
+- `main/network/player_esp:157` — 3D Box (semantic-reconciliation-open).
+- `main/network/player_esp:166` — [R] Red (semantic-reconciliation-open).
+- `main/network/player_esp:173` — [G] Green (semantic-reconciliation-open).
+- `main/network/player_esp:180` — [B] Blue (semantic-reconciliation-open).
+- `main/network/player_esp:191` — [R] Red (semantic-reconciliation-open).
+- `main/network/player_esp:198` — [G] Green (semantic-reconciliation-open).
+- `main/network/player_esp:205` — [B] Blue (semantic-reconciliation-open).
+- `main/network/players:187` — Spectate (semantic-reconciliation-open).
+- `main/network/protection/protection:103` — Paralyse (semantic-reconciliation-open).
+- `main/network/protection/protection:72` — Notify Attacks (semantic-reconciliation-open).
+- `main/network/protection/protection:95` — Fire (semantic-reconciliation-open).
+- `main/network/protection/protection:99` — Explosion (semantic-reconciliation-open).
+- `main/player:117` — Unlimited Stamina (semantic-reconciliation-open).
+- `main/player:133` — No Ragdoll (semantic-reconciliation-open).
+- `main/player:139` — Super Jump (semantic-reconciliation-open).
+- `main/player:144` — Super Swim (semantic-reconciliation-open).
+- `main/player:150` — Super Run (semantic-reconciliation-open).
+- `main/player:156` — Clone (semantic-reconciliation-open).
+- `main/player:161` — Clean (semantic-reconciliation-open).
+- `main/player:171` — Suicide (semantic-reconciliation-open).
+- `main/player:176` — Forcefield (semantic-reconciliation-open).
+- `main/player:181` — Shrink (semantic-reconciliation-open).
+- `main/player:47` — Invincibility (semantic-reconciliation-open).
+- `main/player:58` — Never Wanted (semantic-reconciliation-open).
+- `main/player:64` — No Bounty (semantic-reconciliation-open).
+- `main/player:69` — Off the Radar (semantic-reconciliation-open).
+- `main/player:85` — End Pursuit (semantic-reconciliation-open).
+- `main/player:90` — Invisibility (semantic-reconciliation-open).
+- `main/player/model_change:25` — Dynamic row (semantic-reconciliation-open).
+- `main/player/model:46` — Refresh Model (semantic-reconciliation-open).
+- `main/player/model:56` — Custom Input (semantic-reconciliation-open).
+- `main/player/particles:18` — Override Predefined Scale (semantic-reconciliation-open).
+- `main/player/particles:23` — Looped Particle Runtime (semantic-reconciliation-open).
+- `main/player/particles:33` — Dynamic row (semantic-reconciliation-open).
+- `main/player/visions:41` — Set Vision via ID (semantic-reconciliation-open).
+- `main/player/visions:47` — Custom Input (semantic-reconciliation-open).
+- `main/player/visions:71` — Dynamic row (semantic-reconciliation-open).
+- `main/player/wardrobe:10416` — Save (semantic-reconciliation-open).
+- `main/player/wardrobe:10423` — Load (semantic-reconciliation-open).
+- `main/player/wardrobe:10435` — Clear (semantic-reconciliation-open).
+- `main/player/wardrobe:10440` — ~e~Clear (semantic-reconciliation-open).
+- `main/player/wardrobe:10451` — Head (semantic-reconciliation-open).
+- `main/player/wardrobe:10455` — Hair (semantic-reconciliation-open).
+- `main/player/wardrobe:10460` — Facial Hair (semantic-reconciliation-open).
+- `main/player/wardrobe:10465` — Teeth (semantic-reconciliation-open).
+- `main/player/wardrobe:10469` — Torso (semantic-reconciliation-open).
+- `main/player/wardrobe:10473` — Eyes (semantic-reconciliation-open).
+- `main/player/wardrobe:10477` — Legs (semantic-reconciliation-open).
+- `main/player/wardrobe:10483` — Hats (semantic-reconciliation-open).
+- `main/player/wardrobe:10487` — Mask (semantic-reconciliation-open).
+- `main/player/wardrobe:10491` — Neckwear (semantic-reconciliation-open).
+- `main/player/wardrobe:10495` — Eyewear (semantic-reconciliation-open).
+- `main/player/wardrobe:10501` — Shirts (semantic-reconciliation-open).
+- `main/player/wardrobe:10505` — Vests (semantic-reconciliation-open).
+- `main/player/wardrobe:10509` — Cloaks (semantic-reconciliation-open).
+- `main/player/wardrobe:10513` — Coats (semantic-reconciliation-open).
+- `main/player/wardrobe:10517` — Coats (MP) (semantic-reconciliation-open).
+- `main/player/wardrobe:10521` — Ponchos (semantic-reconciliation-open).
+- `main/player/wardrobe:10525` — Armor (semantic-reconciliation-open).
+- `main/player/wardrobe:10529` — Loadouts (semantic-reconciliation-open).
+- `main/player/wardrobe:10533` — Gloves (semantic-reconciliation-open).
+- `main/player/wardrobe:10537` — Badge (semantic-reconciliation-open).
+- `main/player/wardrobe:10541` — Rings Right Hand (semantic-reconciliation-open).
+- `main/player/wardrobe:10545` — Rings Left Hand (semantic-reconciliation-open).
+- `main/player/wardrobe:10549` — Bracelet (semantic-reconciliation-open).
+- `main/player/wardrobe:10553` — Guantlets (semantic-reconciliation-open).
+- `main/player/wardrobe:10557` — Necktie (semantic-reconciliation-open).
+- `main/player/wardrobe:10561` — Suspenders (semantic-reconciliation-open).
+- `main/player/wardrobe:10565` — Satchel (semantic-reconciliation-open).
+- `main/player/wardrobe:10569` — Accessories (semantic-reconciliation-open).
+- `main/player/wardrobe:10576` — Skirt (semantic-reconciliation-open).
+- `main/player/wardrobe:10581` — Pants (semantic-reconciliation-open).
+- `main/player/wardrobe:10585` — Spurs (semantic-reconciliation-open).
+- `main/player/wardrobe:10589` — Chaps (semantic-reconciliation-open).
+- `main/player/wardrobe:10593` — Spats (semantic-reconciliation-open).
+- `main/player/wardrobe:10597` — Boots (semantic-reconciliation-open).
+- `main/player/wardrobe:10601` — Leg Accessories (semantic-reconciliation-open).
+- `main/player/wardrobe:10605` — Gunbelts (semantic-reconciliation-open).
+- `main/player/wardrobe:10609` — Belts (semantic-reconciliation-open).
+- `main/player/wardrobe:10613` — Belt Buckles (semantic-reconciliation-open).
+- `main/player/wardrobe:10617` — Offhand Holsters (semantic-reconciliation-open).
+- `main/settings:69` —  (semantic-reconciliation-open).
+- `main/spawn/spawn_manage_selected:100` — Give Weapon (semantic-reconciliation-open).
+- `main/spawn/spawn_manage_selected:104` — Kill (semantic-reconciliation-open).
+- `main/spawn/spawn_manage_selected:107` — Smite (semantic-reconciliation-open).
+- `main/spawn/spawn_manage_selected:110` — Scale (semantic-reconciliation-open).
+- `main/spawn/spawn_manage_selected:114` — Remove all Weapons (semantic-reconciliation-open).
+- `main/spawn/spawn_manage_selected:123` — Place on Ground (semantic-reconciliation-open).
+- `main/spawn/spawn_manage_selected:129` — Creation Overlay (semantic-reconciliation-open).
+- `main/spawn/spawn_manage_selected:132` — Warp Into (semantic-reconciliation-open).
+- `main/spawn/spawn_manage_selected:135` — Teleport to Me (semantic-reconciliation-open).
+- `main/spawn/spawn_manage_selected:138` — Teleport to Entity (semantic-reconciliation-open).
+- `main/spawn/spawn_manage_selected:141` — Invincibility (semantic-reconciliation-open).
+- `main/spawn/spawn_manage_selected:144` — Attach to Player (semantic-reconciliation-open).
+- `main/spawn/spawn_manage_selected:150` — Detach (semantic-reconciliation-open).
+- `main/spawn/spawn_manage_selected:154` — Delete (semantic-reconciliation-open).
+- `main/spawn/spawn_manage_selected:78` — Sprint to Me (semantic-reconciliation-open).
+- `main/spawn/spawn_manage_selected:83` — Jump (semantic-reconciliation-open).
+- `main/spawn/spawn_manage_selected:88` — Put Hands Up (semantic-reconciliation-open).
+- `main/spawn/spawn_manage_selected:93` — Employ as Bodyguard (semantic-reconciliation-open).
+- `main/spawn/spawn_ped_list:25` — Dynamic row (semantic-reconciliation-open).
+- `main/spawn/spawn_ped:93` — Custom Input (semantic-reconciliation-open).
+- `main/spawn/spawn_plants:96` — Dynamic row (semantic-reconciliation-open).
+- `main/spawn/spawn_settings:18` — Spawn Sedated (semantic-reconciliation-open).
+- `main/spawn/spawn_settings:22` — Spawn with Blip (semantic-reconciliation-open).
+- `main/spawn/spawn_settings:25` — Spawn Dead (semantic-reconciliation-open).
+- `main/spawn/spawn_settings:28` — Spawn with Particle (semantic-reconciliation-open).
+- `main/spawn/spawn_settings:31` — Spawn with Invincibility (semantic-reconciliation-open).
+- `main/spawn/spawn_settings:34` — Spawn with Creation Overlay (semantic-reconciliation-open).
+- `main/spawn/spawn_settings:37` — Spawn Frozen (semantic-reconciliation-open).
+- `main/spawn/spawn_settings:40` — Add to Spawn Manager (semantic-reconciliation-open).
+- `main/spawn/spawn_settings:48` — Spawn with Blip (semantic-reconciliation-open).
+- `main/spawn/spawn_settings:51` — Spawn with Particle (semantic-reconciliation-open).
+- `main/spawn/spawn_settings:54` — Spawn with Invincibility (semantic-reconciliation-open).
+- `main/spawn/spawn_settings:57` — Spawn with Creation Overlay (semantic-reconciliation-open).
+- `main/spawn/spawn_settings:60` — Spawn Frozen (semantic-reconciliation-open).
+- `main/spawn/spawn_settings:63` — Spawn Inside (semantic-reconciliation-open).
+- `main/spawn/spawn_settings:66` — Delete Current Vehicle (semantic-reconciliation-open).
+- `main/spawn/spawn_settings:69` — Add to Spawn Manager (semantic-reconciliation-open).
+- `main/spawn/spawn_vehicle:122` — Trains (semantic-reconciliation-open).
+- `main/spawn/spawn_vehicle:127` — Wagons (semantic-reconciliation-open).
+- `main/spawn/spawn_vehicle:132` — Boats (semantic-reconciliation-open).
+- `main/spawn/spawn_vehicle:137` — Stagecoaches (semantic-reconciliation-open).
+- `main/spawn/spawn_vehicle:142` — Carts (semantic-reconciliation-open).
+- `main/spawn/spawn_vehicle:147` — Special (semantic-reconciliation-open).
+- `main/spawn/spawn_vehicle:99` — Custom Input (semantic-reconciliation-open).
+- `main/teleport:103` — To Moonshine Shack (semantic-reconciliation-open).
+- `main/teleport:70` — Auto Waypoint (semantic-reconciliation-open).
+- `main/teleport:74` — To Closest Player (semantic-reconciliation-open).
+- `main/teleport:78` — To Last Mount (semantic-reconciliation-open).
+- `main/teleport:86` — To Madam Nazar (semantic-reconciliation-open).
+- `main/teleport:94` — To my Camp (semantic-reconciliation-open).
+- `main/teleport/collectibles:104` — Heirlooms (semantic-reconciliation-open).
+- `main/teleport/collectibles:108` — Cups (semantic-reconciliation-open).
+- `main/teleport/collectibles:112` — Swords (semantic-reconciliation-open).
+- `main/teleport/collectibles:116` — Wands (semantic-reconciliation-open).
+- `main/teleport/collectibles:120` — Pentacles (semantic-reconciliation-open).
+- `main/teleport/collectibles:99` — Cycle (semantic-reconciliation-open).
+- `main/teleport/directional:20` — Up (semantic-reconciliation-open).
+- `main/teleport/directional:25` — Down (semantic-reconciliation-open).
+- `main/teleport/directional:30` — Left (semantic-reconciliation-open).
+- `main/teleport/directional:35` — Right (semantic-reconciliation-open).
+- `main/teleport/directional:40` — Forward (semantic-reconciliation-open).
+- `main/teleport/directional:45` — Back (semantic-reconciliation-open).
+- `main/teleport/popular_locations:23` — Dynamic row (semantic-reconciliation-open).
+- `main/teleport/post_office_locations:26` — Dynamic row (semantic-reconciliation-open).
+- `main/teleport/save_and_load_teleport:40` — No teleports saved :( (semantic-reconciliation-open).
+- `main/teleport/save_and_load_teleport:44` — Dynamic row (semantic-reconciliation-open).
+- `main/teleport/save_and_load_teleport:73` — Save Current Location (semantic-reconciliation-open).
+- `main/teleport/shop_locations:71` — Saint Dennis (semantic-reconciliation-open).
+- `main/teleport/shop_locations:76` — Valentine (semantic-reconciliation-open).
+- `main/teleport/shop_locations:81` — Blackwater (semantic-reconciliation-open).
+- `main/teleport/shop_locations:86` — Armadillo (semantic-reconciliation-open).
+- `main/teleport/shop_locations:91` — Tumbleweed (semantic-reconciliation-open).
+- `main/teleport/train_locations:25` — Dynamic row (semantic-reconciliation-open).
+- `main/vehicle/mount:30` — Get on Last Mount (semantic-reconciliation-open).
+- `main/vehicle/mount:34` — Invincibility (semantic-reconciliation-open).
+- `main/vehicle/mount:40` — Invisibility (semantic-reconciliation-open).
+- `main/vehicle/mount:45` — Unlimited Stamina (semantic-reconciliation-open).
+- `main/vehicle/mount:50` — Instant Health Regen (semantic-reconciliation-open).
+- `main/vehicle/mount:54` — No Ragdoll (semantic-reconciliation-open).
+- `main/vehicle/mount:60` — Super Gallop (semantic-reconciliation-open).
+- `main/vehicle/mount:71` — Clone (semantic-reconciliation-open).
+- `main/vehicle/mount:76` — Clean (semantic-reconciliation-open).
+- `main/vehicle/mount:81` — Euthanize (semantic-reconciliation-open).
+- `main/vehicle/mount:86` — Mount Scale (semantic-reconciliation-open).
+- `main/vehicle/vehicle_particles:52` — Enable Particles (semantic-reconciliation-open).
+- `main/vehicle/vehicle_particles:55` — Particle (semantic-reconciliation-open).
+- `main/vehicle/vehicle_particles:59` — Scale (semantic-reconciliation-open).
+- `main/vehicle/vehicle_particles:68` — Dynamic row (semantic-reconciliation-open).
+- `main/vehicle/vehicle_particles:74` — Incompatible vehicle :( (semantic-reconciliation-open).
+- `main/vehicle/vehicle_particles:77` — You need to be in a vehicle :( (semantic-reconciliation-open).
+- `main/vehicle/vehicle_weapons:28` — Enable Weapons (semantic-reconciliation-open).
+- `main/vehicle/vehicle_weapons:32` — Weapon (semantic-reconciliation-open).
+- `main/vehicle/vehicle_weapons:37` — Speed (semantic-reconciliation-open).
+- `main/vehicle/vehicle_weapons:42` — Take the Blame (semantic-reconciliation-open).
+- `main/vehicle/vehicle_weapons:47` — Guidelines (semantic-reconciliation-open).
+- `main/weapon/explosion:70` — Enable Explosion Gun (semantic-reconciliation-open).
+- `main/weapon/explosion:79` — Audible (semantic-reconciliation-open).
+- `main/weapon/explosion:84` — Invisible (semantic-reconciliation-open).
+- `main/weapon/explosion:89` — Radius (semantic-reconciliation-open).
+- `main/weapon/explosion:94` — Camera Shake (semantic-reconciliation-open).
+- `main/weapon/explosion:99` — Owner (semantic-reconciliation-open).
+- `main/weapon/shooter:104` — Snakes (semantic-reconciliation-open).
+- `main/weapon/shooter:110` — Males (semantic-reconciliation-open).
+- `main/weapon/shooter:116` — Females (semantic-reconciliation-open).
+- `main/weapon/shooter:122` — Females (semantic-reconciliation-open).
+- `main/weapon/shooter:49` — Enable Entity Shooter (semantic-reconciliation-open).
+- `main/weapon/shooter:53` — Type (semantic-reconciliation-open).
+- `main/weapon/shooter:62` — Trains (semantic-reconciliation-open).
+- `main/weapon/shooter:68` — Wagons (semantic-reconciliation-open).
+- `main/weapon/shooter:74` — Stagecoach (semantic-reconciliation-open).
+- `main/weapon/shooter:80` — Boats (semantic-reconciliation-open).
+- `main/weapon/shooter:86` — Alligators (semantic-reconciliation-open).
+- `main/weapon/shooter:92` — Dogs (semantic-reconciliation-open).
+- `main/weapon/shooter:98` — Sparrows (semantic-reconciliation-open).
+- `main/weapon/weapon_list_full:31` — ~Unnamed Weapon~ (semantic-reconciliation-open).
+- `main/weapon/weapon_list:25` — Dynamic row (semantic-reconciliation-open).
+- `main/weapon/weapon_mods:244` — Delete Gun (semantic-reconciliation-open).
+- `main/weapon/weapon_mods:249` — Force Gun (semantic-reconciliation-open).
+- `main/weapon/weapon_mods:259` — Smite Gun (semantic-reconciliation-open).
+- `main/weapon/weapon_mods:264` — Zeus Gun (semantic-reconciliation-open).
+- `main/weapon/weapon_mods:269` — Throwable Gun (semantic-reconciliation-open).
+- `main/weapon/weapon_mods:275` — Defibrillator Gun (semantic-reconciliation-open).
+- `main/weapon/weapon_mods:285` — Shrink Gun (semantic-reconciliation-open).
+- `main/weapon/weapon_mods:290` — Explosive Ammo (semantic-reconciliation-open).
+- `main/weapon/weapon_mods:295` — Teleport Gun (semantic-reconciliation-open).
+- `main/weapon/weapons:217` — Immobile Weapons (semantic-reconciliation-open).
+- `main/weapon/weapons:226` — Max Weapon Upgrades (Current Weapon) (semantic-reconciliation-open).
+- `main/weapon/weapons:234` — Max Weapon Upgrades (All Weapons) (semantic-reconciliation-open).
+- `main/weapon/weapons:244` — Give Ammo (semantic-reconciliation-open).
+- `main/weapon/weapons:249` — Give All Ammo (Unlocked Weapons) (semantic-reconciliation-open).
+- `main/weapon/weapons:259` — Drop All Ammo (semantic-reconciliation-open).
+- `main/weapon/weapons:263` — Give All Weapons (unlocked) (semantic-reconciliation-open).
+- `main/world:102` — Ground Snow (semantic-reconciliation-open).
+- `main/world:107` — Giant Mode (semantic-reconciliation-open).
+- `main/world:112` — Disable Gravity (semantic-reconciliation-open).
+- `main/world:117` — Delete Nearby Entities (semantic-reconciliation-open).
+- `main/world:98` — Bypass Restricted Areas (semantic-reconciliation-open).
+- `main/world/mini_games:164` — Stop Mini Game (semantic-reconciliation-open).
+- `main/world/mini_games:173` — Undead Nightmare (semantic-reconciliation-open).
+- `main/world/objects:38` — Teleport to Me (semantic-reconciliation-open).
+- `main/world/objects:42` — Teleport (semantic-reconciliation-open).
+- `main/world/objects:48` — Delete (semantic-reconciliation-open).
+- `main/world/objects:55` — ESP (semantic-reconciliation-open).
+- `main/world/ped:103` — Launch (semantic-reconciliation-open).
+- `main/world/ped:107` — Scale (semantic-reconciliation-open).
+- `main/world/ped:112` — Sprint to Me (semantic-reconciliation-open).
+- `main/world/ped:117` — Jump (semantic-reconciliation-open).
+- `main/world/ped:122` — Put Hands Up (semantic-reconciliation-open).
+- `main/world/ped:127` — Employ as Bodyguard (semantic-reconciliation-open).
+- `main/world/ped:132` — Delete (semantic-reconciliation-open).
+- `main/world/ped:145` — Grab Dead Peds (semantic-reconciliation-open).
+- `main/world/ped:149` — ESP (semantic-reconciliation-open).
+- `main/world/ped:87` — Teleport (semantic-reconciliation-open).
+- `main/world/ped:92` — Kill (semantic-reconciliation-open).
+- `main/world/ped:97` — Smite (semantic-reconciliation-open).
+- `main/world/train:30` — Find Train (semantic-reconciliation-open).
+- `main/world/train:38` — Drive (semantic-reconciliation-open).
+- `main/world/train:43` — Set Speed (semantic-reconciliation-open).
+- `main/world/treasure_finder:48` — No treasure found near you :( (semantic-reconciliation-open).
+- `main/world/treasure/selected_treasure:42` — Teleport to Chest (semantic-reconciliation-open).
+- `main/world/treasure/selected_treasure:46` — Teleport to Me (semantic-reconciliation-open).
+- `main/world/treasure/selected_treasure:50` — Delete (semantic-reconciliation-open).
+- `main/world/vehicles:55` — Teleport (semantic-reconciliation-open).
+- `main/world/vehicles:60` — Launch (semantic-reconciliation-open).
+- `main/world/vehicles:68` — Delete (semantic-reconciliation-open).
+- `main/world/vehicles:81` — ESP (semantic-reconciliation-open).
+
+## Unresolved scope, platform or conditional declarations (21)
+
+- `main:274` — RID -&gt; Name (developer-conditional-source).
+- `main:281` — Name -&gt; RID (developer-conditional-source).
+- `main:288` — idkwhatimdoing (developer-conditional-source).
+- `main:382` — dump inventory pool (developer-conditional-source).
+- `main:387` — monitor inventory pool (developer-conditional-source).
+- `main/network:133` — Session (historical-exclusion-requires-scope-review).
+- `main/network/friends/selected_friend:51` — Kick Player (historical-exclusion-requires-scope-review).
+- `main/network/nasty/crash:166` — Crash [v1] (historical-exclusion-requires-scope-review).
+- `main/network/nasty/crash:172` — Crash [v2] (historical-exclusion-requires-scope-review).
+- `main/network/overseer/selected_overseer:164` — Kick Player (historical-exclusion-requires-scope-review).
+- `main/network/overseer/selected_overseer:86` — Crash (historical-exclusion-requires-scope-review).
+- `main/network/ozark_detections:20` — Broadcast Detection (historical-exclusion-requires-scope-review).
+- `main/network/ozark_detections:25` — Passive (historical-exclusion-requires-scope-review).
+- `main/network/players:183` — Add Friend (historical-exclusion-requires-scope-review).
+- `main/network/players:193` — Add to Overseer (historical-exclusion-requires-scope-review).
+- `main/network/players:207` — Kick Player (historical-exclusion-requires-scope-review).
+- `main/network/presence/network_presence:200` — Kick Player (historical-exclusion-requires-scope-review).
+- `main/network/recent/selected_recent_player:90` — Kick Player (historical-exclusion-requires-scope-review).
+- `main/scripthook:1287` — Unload All (platform-only-source-loader).
+- `main/scripthook:1316` — Dynamic row (platform-only-source-loader).
+- `main/scripthook:1322` — Dynamic row (platform-only-source-loader).
