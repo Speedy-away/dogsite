@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "platform": "ps4",
+  "game": "gta5",
+  "product": "ScoobyGTA",
+  "version": "1.0.0",
+  "channel": "beta",
+  "title_id": "CUSA00411",
+  "app_version": "01.57",
+  "stable_release_ready": false,
+  "on_console_tested": false,
+  "url": "https://scoobymenu.cc/console/downloads/gta5/1.0.0/eac00c934c17/ScoobyGTA.sprx",
+  "bytes": 11339984,
+  "sha256": "eac00c934c173c8e518dbb346593df98b6104b1def9df9f94395a637b1a81d22",
+  "resources_url": "https://scoobyp98.github.io/scooby-manager-update/games/gta5/downloads/catalog.json",
+  "files": [
+    {
+      "name": "ScoobyGTA.sprx",
+      "bytes": 11339984,
+      "sha256": "eac00c934c173c8e518dbb346593df98b6104b1def9df9f94395a637b1a81d22",
+      "url": "https://scoobymenu.cc/console/downloads/gta5/1.0.0/eac00c934c17/ScoobyGTA.sprx"
+    },
+    {
+      "name": "ScoobyGTA-PS4.zip",
+      "bytes": 5124294,
+      "sha256": "d3d529be2ba3315d76b1c3acacae6b306a78d0c7c851bd431fa83627ab82437b",
+      "url": "https://scoobymenu.cc/console/downloads/gta5/1.0.0/eac00c934c17/ScoobyGTA-PS4.zip"
+    },
+    {
+      "name": "ScoobyPS4-Resources.zip",
+      "bytes": 552760,
+      "sha256": "3cb19dfd67bccd997e4f791162275e63f117f8effdf7adaa60f450080ac0b53f",
+      "url": "https://scoobymenu.cc/console/downloads/gta5/1.0.0/eac00c934c17/ScoobyPS4-Resources.zip"
+    }
+  ],
+  "minimum_version": "1.0.0",
+  "version_label": "1.0.0 Beta",
+  "validation": {
+    "schema": 1,
+    "game": "gta5",
+    "version": "1.0.0",
+    "bytes": 11339984,
+    "sha256": "eac00c934c173c8e518dbb346593df98b6104b1def9df9f94395a637b1a81d22",
+    "source_sha256": "f799dbc85386ba4dd6161dcb5ef4fc7f4dd53cd4a7d04b768e06dc8322511192",
+    "static_checks_passed": true,
+    "host_checks_passed": true,
+    "companions": [
+      {
+        "name": "ScoobyGTA-PS4.zip",
+        "bytes": 5124294,
+        "sha256": "d3d529be2ba3315d76b1c3acacae6b306a78d0c7c851bd431fa83627ab82437b"
+      },
+      {
+        "name": "ScoobyPS4-Resources.zip",
+        "bytes": 552760,
+        "sha256": "3cb19dfd67bccd997e4f791162275e63f117f8effdf7adaa60f450080ac0b53f"
+      }
+    ],
+    "provenance": {
+      "date": "2026-12-04",
+      "manifest_sha256": "181aa06a0d0766e2015aedcbfe777f4888cb6641009b604cf0202bc948860c2b",
+      "host_tests": {
+        "auth": 9,
+        "baseStorageOn": 43,
+        "baseStorageOff": 40,
+        "rdr2": 194,
+        "gta5": 153,
+        "fortnite": 77,
+        "overwatchClang": 45,
+        "r6": 25,
+        "packaging": 10,
+        "allPassed": true,
+        "total": 596,
+        "focusedRdr2": {
+          "settingsAssertions": 24880,
+          "autosaveAssertions": 581,
+          "queueDetachRaceIterations": 2560
+        }
+      },
+      "packaging_tests": 11,
+      "elf_sha256": "71838c40b018cdcec619cdb4cb7bee083b25f03699862130fafad89b0fbda0b0",
+      "configuration_sha256": "5cdaf189b1b31507d5b65322ad769c1a3a555d94fd140fa7eab96fd9ad845dca",
+      "on_console_tested": false
+    }
+  }
+}

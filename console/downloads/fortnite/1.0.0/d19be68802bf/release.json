@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "platform": "ps4",
+  "game": "fortnite",
+  "product": "ScoobyFortnite",
+  "version": "1.0.0",
+  "channel": "beta",
+  "title_id": "CUSA07669",
+  "app_version": "05.28",
+  "stable_release_ready": false,
+  "on_console_tested": false,
+  "url": "https://scoobymenu.cc/console/downloads/fortnite/1.0.0/d19be68802bf/ScoobyFortnite.sprx",
+  "bytes": 5304672,
+  "sha256": "d19be68802bffcd4f437c4c1c5520477e7fddde670b3b5dc6cb1976172c26b43",
+  "resources_url": "https://scoobyp98.github.io/scooby-manager-update/games/fortnite/downloads/catalog.json",
+  "files": [
+    {
+      "name": "ScoobyFortnite.sprx",
+      "bytes": 5304672,
+      "sha256": "d19be68802bffcd4f437c4c1c5520477e7fddde670b3b5dc6cb1976172c26b43",
+      "url": "https://scoobymenu.cc/console/downloads/fortnite/1.0.0/d19be68802bf/ScoobyFortnite.sprx"
+    },
+    {
+      "name": "ScoobyFortnite-PS4.zip",
+      "bytes": 3350344,
+      "sha256": "8b6fe5d1f83678b9f7c419b78a3ca97796deb22b0ddf58e629497267b048d658",
+      "url": "https://scoobymenu.cc/console/downloads/fortnite/1.0.0/d19be68802bf/ScoobyFortnite-PS4.zip"
+    },
+    {
+      "name": "ScoobyPS4-Resources.zip",
+      "bytes": 552760,
+      "sha256": "064d8f8899c63e0b7db9e2abe5b8e31e2b97b1216e0c0be56d0b73a1ffc19466",
+      "url": "https://scoobymenu.cc/console/downloads/fortnite/1.0.0/d19be68802bf/ScoobyPS4-Resources.zip"
+    }
+  ],
+  "minimum_version": "1.0.0",
+  "version_label": "1.0.0 Beta",
+  "validation": {
+    "schema": 1,
+    "game": "fortnite",
+    "version": "1.0.0",
+    "bytes": 5304672,
+    "sha256": "d19be68802bffcd4f437c4c1c5520477e7fddde670b3b5dc6cb1976172c26b43",
+    "source_sha256": "1b14ada817fda3d0d27492bf5e9d7d28a35647d93422f4238a2c4df5f0ca0898",
+    "static_checks_passed": true,
+    "host_checks_passed": true,
+    "companions": [
+      {
+        "name": "ScoobyFortnite-PS4.zip",
+        "bytes": 3350344,
+        "sha256": "8b6fe5d1f83678b9f7c419b78a3ca97796deb22b0ddf58e629497267b048d658"
+      },
+      {
+        "name": "ScoobyPS4-Resources.zip",
+        "bytes": 552760,
+        "sha256": "064d8f8899c63e0b7db9e2abe5b8e31e2b97b1216e0c0be56d0b73a1ffc19466"
+      }
+    ],
+    "provenance": {
+      "date": "2026-12-04",
+      "manifest_sha256": "181aa06a0d0766e2015aedcbfe777f4888cb6641009b604cf0202bc948860c2b",
+      "host_tests": {
+        "auth": 9,
+        "baseStorageOn": 43,
+        "baseStorageOff": 40,
+        "rdr2": 194,
+        "gta5": 153,
+        "fortnite": 77,
+        "overwatchClang": 45,
+        "r6": 25,
+        "packaging": 10,
+        "allPassed": true,
+        "total": 596,
+        "focusedRdr2": {
+          "settingsAssertions": 24880,
+          "autosaveAssertions": 581,
+          "queueDetachRaceIterations": 2560
+        }
+      },
+      "packaging_tests": 11,
+      "elf_sha256": "aa3dfc506a93471d068801b15c7c3bf02d577ec17ffb4daf4fc68bdc57f79113",
+      "configuration_sha256": "bab0eb8057e402a66a9cc5e3ca46419930a7426eb1a162d00b189d43efd68744",
+      "on_console_tested": false
+    }
+  }
+}

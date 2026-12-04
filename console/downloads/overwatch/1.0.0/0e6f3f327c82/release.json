@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "platform": "ps4",
+  "game": "overwatch",
+  "product": "ScoobyOverwatch",
+  "version": "1.0.0",
+  "channel": "beta",
+  "title_id": "CUSA03974",
+  "app_version": "04.40",
+  "stable_release_ready": false,
+  "on_console_tested": false,
+  "url": "https://scoobymenu.cc/console/downloads/overwatch/1.0.0/0e6f3f327c82/ScoobyOverwatch.sprx",
+  "bytes": 5052128,
+  "sha256": "0e6f3f327c829761b9f8b72acd47804de066d8d535b7e049a961652f6bcae4d6",
+  "resources_url": "https://scoobyp98.github.io/scooby-manager-update/games/overwatch/downloads/catalog.json",
+  "files": [
+    {
+      "name": "ScoobyOverwatch.sprx",
+      "bytes": 5052128,
+      "sha256": "0e6f3f327c829761b9f8b72acd47804de066d8d535b7e049a961652f6bcae4d6",
+      "url": "https://scoobymenu.cc/console/downloads/overwatch/1.0.0/0e6f3f327c82/ScoobyOverwatch.sprx"
+    },
+    {
+      "name": "ScoobyOverwatch-PS4.zip",
+      "bytes": 3159386,
+      "sha256": "8c4194d2653825083250d1b0f393bec6ebf8924eddc9ac463f64621ec4da7704",
+      "url": "https://scoobymenu.cc/console/downloads/overwatch/1.0.0/0e6f3f327c82/ScoobyOverwatch-PS4.zip"
+    },
+    {
+      "name": "ScoobyPS4-Resources.zip",
+      "bytes": 552760,
+      "sha256": "aa0c3007b7b722fae962d47da94e874cc847969d2609d89bf12713d4099cac76",
+      "url": "https://scoobymenu.cc/console/downloads/overwatch/1.0.0/0e6f3f327c82/ScoobyPS4-Resources.zip"
+    }
+  ],
+  "minimum_version": "1.0.0",
+  "replaces_sha256": "a2e8c86a18111e3cad9afd7de35e9fbaed36b4e072a54f698bb3e417721ca04e",
+  "version_label": "1.0.0 Beta",
+  "validation": {
+    "schema": 1,
+    "game": "overwatch",
+    "version": "1.0.0",
+    "bytes": 5052128,
+    "sha256": "0e6f3f327c829761b9f8b72acd47804de066d8d535b7e049a961652f6bcae4d6",
+    "source_sha256": "1b1c04f290ffc77184ce28c53ab0c7a0089aa9c2d573d43fcc717597da6ef19d",
+    "static_checks_passed": true,
+    "host_checks_passed": true,
+    "companions": [
+      {
+        "name": "ScoobyOverwatch-PS4.zip",
+        "bytes": 3159386,
+        "sha256": "8c4194d2653825083250d1b0f393bec6ebf8924eddc9ac463f64621ec4da7704"
+      },
+      {
+        "name": "ScoobyPS4-Resources.zip",
+        "bytes": 552760,
+        "sha256": "aa0c3007b7b722fae962d47da94e874cc847969d2609d89bf12713d4099cac76"
+      }
+    ],
+    "provenance": {
+      "date": "2026-12-04",
+      "manifest_sha256": "181aa06a0d0766e2015aedcbfe777f4888cb6641009b604cf0202bc948860c2b",
+      "host_tests": {
+        "auth": 9,
+        "baseStorageOn": 43,
+        "baseStorageOff": 40,
+        "rdr2": 194,
+        "gta5": 153,
+        "fortnite": 77,
+        "overwatchClang": 45,
+        "r6": 25,
+        "packaging": 10,
+        "allPassed": true,
+        "total": 596,
+        "focusedRdr2": {
+          "settingsAssertions": 24880,
+          "autosaveAssertions": 581,
+          "queueDetachRaceIterations": 2560
+        }
+      },
+      "packaging_tests": 11,
+      "elf_sha256": "6ed410122be6ef8e62c8bb104fffaa93b770e29995499ac4400ce4d9074abd3d",
+      "configuration_sha256": "bc716d79dbb8205f81ff4921d3f3aa9a1cff53e449ea45542c2ca32c0a366bd8",
+      "on_console_tested": false
+    }
+  }
+}
