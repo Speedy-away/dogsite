@@ -135,7 +135,18 @@ function checkFeeds() {
     assert.equal(digest(resources.get('user/data/Scooby/assets/notification/scooby-d55b6bbd770db282.png')), expectedLogoHash);
     feeds.set(id, { ...feed, zip });
   }
-  console.log('PASS: all five Beta feeds, minimum versions, immutable URLs, byte counts, SHA-256s, SELF plugins, exact ZIP payloads, blank account examples, auth guides and notification companions.');
+  const compatibility = JSON.parse(fs.readFileSync(path.join(update, 'games/r6/03.71/version.json')));
+  assert.equal(compatibility.game, 'r6'); assert.equal(compatibility.app_version, '03.71');
+  assert.equal(compatibility.version, feeds.get('r6').version);
+  assert.notEqual(compatibility.sha256, feeds.get('r6').sha256);
+  assert.ok(new URL(compatibility.url).pathname.startsWith('/scooby-manager-update/games/r6/sprx/'));
+  for (const file of compatibility.files) {
+    const bytes = bytesFor(file.url); assert.equal(bytes.length, file.bytes); assert.equal(digest(bytes), file.sha256);
+  }
+  const compatibilityZip = compatibility.files.find(file => file.name === 'ScoobyR6-PS4.zip');
+  checkPackage({ id: 'r6', binary: 'ScoobyR6' }, compatibility, bytesFor(compatibilityZip.url));
+  feeds.set('r6-0371', { ...compatibility, zip: compatibilityZip });
+  console.log('PASS: all five Beta feeds and separate R6 03.71 feed, minimum versions, immutable URLs, byte counts, SHA-256s, SELF plugins, exact ZIP payloads, blank account examples, auth guides and notification companions.');
   return feeds;
 }
 const server = http.createServer((request, response) => {
@@ -176,8 +187,9 @@ async function main() {
       await page.goto(origin + '/console/products/' + id + '/');
       const labels = (await page.locator('.product-heading, .price-label').allTextContents()).join(' ');
       assert.ok(labels.includes(feed.version) && /Beta/i.test(labels), id + ' release labels match its Beta feed: ' + labels);
-      const direct = page.locator('.purchase-card a[download$=".sprx"]');
-      const zip = page.locator('.purchase-card a[download$=".zip"]');
+      const releasePath = '/console/downloads/' + id + '/' + feed.version + '/' + feed.sha256.slice(0, 12) + '/';
+      const direct = page.locator('.purchase-card a[href="' + releasePath + binary + '.sprx"]');
+      const zip = page.locator('.purchase-card a[href="' + releasePath + binary + '-PS4.zip"]');
       assert.equal(await direct.count(), 1); assert.equal(await zip.count(), 1);
       assert.match(await zip.innerText(), /ZIP/i);
       assert.equal(await direct.getAttribute('download'), binary + '.sprx');
@@ -193,6 +205,14 @@ async function main() {
       assert.equal(download.suggestedFilename(), binary + '-PS4.zip');
       assert.equal(digest(fs.readFileSync(await download.path())), feed.zip.sha256, id + ' real local download matches its feed');
       await checkWidths(page, id + ' product');
+      if (id === 'r6') {
+        const compatibility = feeds.get('r6-0371'), block = page.locator('[data-r6-compat]');
+        assert.equal(await block.count(), 1); assert.equal(await block.isVisible(), true);
+        assert.ok((await block.innerText()).includes('03.71'));
+        const expected = '/console/downloads/r6/' + compatibility.version + '/' + compatibility.sha256.slice(0, 12) + '/';
+        assert.equal(await block.locator('a[download$=".sprx"]').getAttribute('href'), expected + 'ScoobyR6.sprx');
+        assert.equal(await block.locator('a[download$=".zip"]').getAttribute('href'), expected + 'ScoobyR6-PS4.zip');
+      }
       if (process.env.SCOOBY_RELEASE_SCREENSHOTS) {
         fs.mkdirSync(process.env.SCOOBY_RELEASE_SCREENSHOTS, { recursive: true });
         await page.setViewportSize({ width: 1440, height: 1100 });

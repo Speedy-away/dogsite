@@ -3,37 +3,36 @@
   "platform": "ps4",
   "game": "overwatch",
   "product": "ScoobyOverwatch",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "channel": "beta",
   "title_id": "CUSA03974",
   "app_version": "04.40",
   "stable_release_ready": false,
   "on_console_tested": false,
-  "url": "https://scoobymenu.cc/console/downloads/overwatch/1.0.0/0e6f3f327c82/ScoobyOverwatch.sprx",
-  "bytes": 5052128,
-  "sha256": "0e6f3f327c829761b9f8b72acd47804de066d8d535b7e049a961652f6bcae4d6",
+  "url": "https://scoobymenu.cc/console/downloads/overwatch/1.0.1/bc31c0bca59e/ScoobyOverwatch.sprx",
+  "bytes": 5052608,
+  "sha256": "bc31c0bca59e06f7bea04aa3e410de49b9bc9eb0ab2343df2063f135ff3f2818",
   "resources_url": "https://scoobyp98.github.io/scooby-manager-update/games/overwatch/downloads/catalog.json",
   "files": [
     {
       "name": "ScoobyOverwatch.sprx",
-      "bytes": 5052128,
-      "sha256": "0e6f3f327c829761b9f8b72acd47804de066d8d535b7e049a961652f6bcae4d6",
-      "url": "https://scoobymenu.cc/console/downloads/overwatch/1.0.0/0e6f3f327c82/ScoobyOverwatch.sprx"
+      "bytes": 5052608,
+      "sha256": "bc31c0bca59e06f7bea04aa3e410de49b9bc9eb0ab2343df2063f135ff3f2818",
+      "url": "https://scoobymenu.cc/console/downloads/overwatch/1.0.1/bc31c0bca59e/ScoobyOverwatch.sprx"
     },
     {
       "name": "ScoobyOverwatch-PS4.zip",
-      "bytes": 3159386,
-      "sha256": "8c4194d2653825083250d1b0f393bec6ebf8924eddc9ac463f64621ec4da7704",
-      "url": "https://scoobymenu.cc/console/downloads/overwatch/1.0.0/0e6f3f327c82/ScoobyOverwatch-PS4.zip"
+      "bytes": 3161315,
+      "sha256": "d3ca21d54f16392e016ece9a4e312230258ff699797b45aa924b21d8f275daa8",
+      "url": "https://scoobymenu.cc/console/downloads/overwatch/1.0.1/bc31c0bca59e/ScoobyOverwatch-PS4.zip"
     },
     {
       "name": "ScoobyPS4-Resources.zip",
       "bytes": 552760,
-      "sha256": "aa0c3007b7b722fae962d47da94e874cc847969d2609d89bf12713d4099cac76",
-      "url": "https://scoobymenu.cc/console/downloads/overwatch/1.0.0/0e6f3f327c82/ScoobyPS4-Resources.zip"
+      "sha256": "7c215dd86c070b6173863c148a69310cb4563bd602d188b48b98f93a1720f6e6",
+      "url": "https://scoobymenu.cc/console/downloads/overwatch/1.0.1/bc31c0bca59e/ScoobyPS4-Resources.zip"
     }
   ],
   "minimum_version": "1.0.0",
-  "replaces_sha256": "a2e8c86a18111e3cad9afd7de35e9fbaed36b4e072a54f698bb3e417721ca04e",
-  "version_label": "1.0.0 Beta"
+  "version_label": "1.0.1 Beta"
 }

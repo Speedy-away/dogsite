@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "platform": "ps4",
+  "game": "overwatch",
+  "product": "ScoobyOverwatch",
+  "version": "1.0.1",
+  "channel": "beta",
+  "title_id": "CUSA03974",
+  "app_version": "04.40",
+  "stable_release_ready": false,
+  "on_console_tested": false,
+  "url": "https://scoobymenu.cc/console/downloads/overwatch/1.0.1/bc31c0bca59e/ScoobyOverwatch.sprx",
+  "bytes": 5052608,
+  "sha256": "bc31c0bca59e06f7bea04aa3e410de49b9bc9eb0ab2343df2063f135ff3f2818",
+  "resources_url": "https://scoobyp98.github.io/scooby-manager-update/games/overwatch/downloads/catalog.json",
+  "files": [
+    {
+      "name": "ScoobyOverwatch.sprx",
+      "bytes": 5052608,
+      "sha256": "bc31c0bca59e06f7bea04aa3e410de49b9bc9eb0ab2343df2063f135ff3f2818",
+      "url": "https://scoobymenu.cc/console/downloads/overwatch/1.0.1/bc31c0bca59e/ScoobyOverwatch.sprx"
+    },
+    {
+      "name": "ScoobyOverwatch-PS4.zip",
+      "bytes": 3161315,
+      "sha256": "d3ca21d54f16392e016ece9a4e312230258ff699797b45aa924b21d8f275daa8",
+      "url": "https://scoobymenu.cc/console/downloads/overwatch/1.0.1/bc31c0bca59e/ScoobyOverwatch-PS4.zip"
+    },
+    {
+      "name": "ScoobyPS4-Resources.zip",
+      "bytes": 552760,
+      "sha256": "7c215dd86c070b6173863c148a69310cb4563bd602d188b48b98f93a1720f6e6",
+      "url": "https://scoobymenu.cc/console/downloads/overwatch/1.0.1/bc31c0bca59e/ScoobyPS4-Resources.zip"
+    }
+  ],
+  "minimum_version": "1.0.0",
+  "version_label": "1.0.1 Beta",
+  "validation": {
+    "schema": 1,
+    "game": "overwatch",
+    "version": "1.0.1",
+    "bytes": 5052608,
+    "sha256": "bc31c0bca59e06f7bea04aa3e410de49b9bc9eb0ab2343df2063f135ff3f2818",
+    "source_sha256": "68f0134224949d82633e16c70d6ea618f90c1100eb371f33105fad06d78f5d29",
+    "static_checks_passed": true,
+    "host_checks_passed": true,
+    "companions": [
+      {
+        "name": "ScoobyOverwatch-PS4.zip",
+        "bytes": 3161315,
+        "sha256": "d3ca21d54f16392e016ece9a4e312230258ff699797b45aa924b21d8f275daa8"
+      },
+      {
+        "name": "ScoobyPS4-Resources.zip",
+        "bytes": 552760,
+        "sha256": "7c215dd86c070b6173863c148a69310cb4563bd602d188b48b98f93a1720f6e6"
+      }
+    ],
+    "validation": {
+      "date": "2026-12-04",
+      "app_version": "04.40",
+      "elf_sha256": "53ec3fa9ba381e708d5ec5ab68e3323e5b3a4b68751cb682d78c769336bc40ca",
+      "configuration_sha256": "e0a88ab7212d3ea2d4e50d799737b78784dc94c011948e486245738880278a99",
+      "auth_suites": 9,
+      "package_suites": 11,
+      "physical_console": false,
+      "automatic_updates": true,
+      "backup_archives": true
+    },
+    "source_commit": "e4a0d97b29f6c64e06041d5b95a054fe4a8b261d"
+  }
+}

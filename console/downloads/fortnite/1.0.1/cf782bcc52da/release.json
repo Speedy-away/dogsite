@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "platform": "ps4",
+  "game": "fortnite",
+  "product": "ScoobyFortnite",
+  "version": "1.0.1",
+  "channel": "beta",
+  "title_id": "CUSA07669",
+  "app_version": "05.28",
+  "stable_release_ready": false,
+  "on_console_tested": false,
+  "url": "https://scoobymenu.cc/console/downloads/fortnite/1.0.1/cf782bcc52da/ScoobyFortnite.sprx",
+  "bytes": 5305152,
+  "sha256": "cf782bcc52da88b110bf26c6171bdf9a9faed94e285d26e34d1c6cd05d65ba5b",
+  "resources_url": "https://scoobyp98.github.io/scooby-manager-update/games/fortnite/downloads/catalog.json",
+  "files": [
+    {
+      "name": "ScoobyFortnite.sprx",
+      "bytes": 5305152,
+      "sha256": "cf782bcc52da88b110bf26c6171bdf9a9faed94e285d26e34d1c6cd05d65ba5b",
+      "url": "https://scoobymenu.cc/console/downloads/fortnite/1.0.1/cf782bcc52da/ScoobyFortnite.sprx"
+    },
+    {
+      "name": "ScoobyFortnite-PS4.zip",
+      "bytes": 3352247,
+      "sha256": "a091c1d0a4e188d51dd23f6591da1df9056e2ab48ad133419ac4ed3b5c8a7d42",
+      "url": "https://scoobymenu.cc/console/downloads/fortnite/1.0.1/cf782bcc52da/ScoobyFortnite-PS4.zip"
+    },
+    {
+      "name": "ScoobyPS4-Resources.zip",
+      "bytes": 552760,
+      "sha256": "a6fea0dfba03eea4bd30f68f4aabc9ba873d704be40258427f9ea4cbf5310dcc",
+      "url": "https://scoobymenu.cc/console/downloads/fortnite/1.0.1/cf782bcc52da/ScoobyPS4-Resources.zip"
+    }
+  ],
+  "minimum_version": "1.0.0",
+  "version_label": "1.0.1 Beta",
+  "validation": {
+    "schema": 1,
+    "game": "fortnite",
+    "version": "1.0.1",
+    "bytes": 5305152,
+    "sha256": "cf782bcc52da88b110bf26c6171bdf9a9faed94e285d26e34d1c6cd05d65ba5b",
+    "source_sha256": "f1dfb61f8020855a68c6662c8907ca24204ba2803c73196f536fcc1bfc10a0e8",
+    "static_checks_passed": true,
+    "host_checks_passed": true,
+    "companions": [
+      {
+        "name": "ScoobyFortnite-PS4.zip",
+        "bytes": 3352247,
+        "sha256": "a091c1d0a4e188d51dd23f6591da1df9056e2ab48ad133419ac4ed3b5c8a7d42"
+      },
+      {
+        "name": "ScoobyPS4-Resources.zip",
+        "bytes": 552760,
+        "sha256": "a6fea0dfba03eea4bd30f68f4aabc9ba873d704be40258427f9ea4cbf5310dcc"
+      }
+    ],
+    "validation": {
+      "date": "2026-12-04",
+      "app_version": "05.28",
+      "elf_sha256": "1ca399034dca72d2fb9b90d163d2d894a842d6a852219aa2d81f2c3a3c7a22c7",
+      "configuration_sha256": "bab0eb8057e402a66a9cc5e3ca46419930a7426eb1a162d00b189d43efd68744",
+      "auth_suites": 9,
+      "package_suites": 11,
+      "physical_console": false,
+      "automatic_updates": true,
+      "backup_archives": true
+    },
+    "source_commit": "e4a0d97b29f6c64e06041d5b95a054fe4a8b261d"
+  }
+}

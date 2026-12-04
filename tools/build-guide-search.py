@@ -173,6 +173,44 @@ class GuideParser(HTMLParser):
                 self.topic = None
 
 
+class AuthCodeParser(HTMLParser):
+    """Keep each PS4 code independently searchable, with its exact remedy."""
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.code = None
+        self.text = []
+        self.topics = []
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "tr" and attrs.get("data-auth-code"):
+            self.code = attrs["data-auth-code"]
+            self.text = []
+
+    def handle_data(self, data):
+        if self.code:
+            self.text.append(data)
+
+    def handle_endtag(self, tag):
+        if tag == "tr" and self.code:
+            self.topics.append({
+                "game": "PS4 error help", "title": self.code + " — meaning and fix",
+                "href": "/guides/ps4/auth/#" + self.code.lower(),
+                "text": " ".join(" ".join(self.text).split()),
+                "tags": ["PS4", "Console", "authentication", "sign in", "login", "network", "update", self.code.replace("-", ""), "RDR2", "R6", "GTA 5", "Fortnite", "Overwatch"],
+            })
+            self.code = None
+
+
+def auth_topics(root):
+    article = root / "guides" / "ps4" / "auth" / "index.html"
+    if not article.exists():
+        return []
+    parser = AuthCodeParser()
+    parser.feed(article.read_text(encoding="utf-8"))
+    return parser.topics
+
+
 if __name__ == "__main__":
     topics = []
     for slug, name in GAMES.items():
@@ -189,6 +227,7 @@ if __name__ == "__main__":
                     aliases += LOADING_ALIASES
                 topic["tags"] = list(dict.fromkeys(aliases))
             topics.extend(parser.topics)
+    topics.extend(auth_topics(ROOT))
     target = ROOT / "assets" / "data" / "guide-search.json"
     topics.extend([
         {

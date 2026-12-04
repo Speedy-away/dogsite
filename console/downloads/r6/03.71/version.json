@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "platform": "ps4",
+  "game": "r6",
+  "product": "ScoobyR6",
+  "version": "1.0.5",
+  "channel": "beta",
+  "title_id": "CUSA01788",
+  "app_version": "03.71",
+  "stable_release_ready": false,
+  "on_console_tested": false,
+  "url": "https://scoobymenu.cc/console/downloads/r6/1.0.5/e26dc4f78248/ScoobyR6.sprx",
+  "bytes": 5406240,
+  "sha256": "e26dc4f7824826dc0096809657f0d870c33f8e2c6a8cd8671a772b787e669d67",
+  "resources_url": "https://scoobyp98.github.io/scooby-manager-update/games/r6/downloads/catalog.json",
+  "files": [
+    {
+      "name": "ScoobyR6.sprx",
+      "bytes": 5406240,
+      "sha256": "e26dc4f7824826dc0096809657f0d870c33f8e2c6a8cd8671a772b787e669d67",
+      "url": "https://scoobymenu.cc/console/downloads/r6/1.0.5/e26dc4f78248/ScoobyR6.sprx"
+    },
+    {
+      "name": "ScoobyR6-PS4.zip",
+      "bytes": 2847309,
+      "sha256": "d3da95c3699e227328b03a6dc0ab07005bbea4c079b3dd33d63f238e1557db25",
+      "url": "https://scoobymenu.cc/console/downloads/r6/1.0.5/e26dc4f78248/ScoobyR6-PS4.zip"
+    },
+    {
+      "name": "ScoobyPS4-Resources.zip",
+      "bytes": 552760,
+      "sha256": "35931ae320ddea6f170893aff91747e9dc199623ee7dc9c60dfea82b98841a1d",
+      "url": "https://scoobymenu.cc/console/downloads/r6/1.0.5/e26dc4f78248/ScoobyPS4-Resources.zip"
+    }
+  ],
+  "minimum_version": "1.0.4",
+  "version_label": "1.0.5 Beta"
+}

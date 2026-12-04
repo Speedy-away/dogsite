@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "platform": "ps4",
+  "game": "gta5",
+  "product": "ScoobyGTA",
+  "version": "1.0.1",
+  "channel": "beta",
+  "title_id": "CUSA00411",
+  "app_version": "01.57",
+  "stable_release_ready": false,
+  "on_console_tested": false,
+  "url": "https://scoobymenu.cc/console/downloads/gta5/1.0.1/926eca4d4db6/ScoobyGTA.sprx",
+  "bytes": 11356976,
+  "sha256": "926eca4d4db642b95fbe0f3ce45d7334a95013a888ded6bed83d49cccbaf03a4",
+  "resources_url": "https://scoobyp98.github.io/scooby-manager-update/games/gta5/downloads/catalog.json",
+  "files": [
+    {
+      "name": "ScoobyGTA.sprx",
+      "bytes": 11356976,
+      "sha256": "926eca4d4db642b95fbe0f3ce45d7334a95013a888ded6bed83d49cccbaf03a4",
+      "url": "https://scoobymenu.cc/console/downloads/gta5/1.0.1/926eca4d4db6/ScoobyGTA.sprx"
+    },
+    {
+      "name": "ScoobyGTA-PS4.zip",
+      "bytes": 5127046,
+      "sha256": "8c78a69a4e4a250224794763ef136fa36055659e03b57532f6915dd24eab71ea",
+      "url": "https://scoobymenu.cc/console/downloads/gta5/1.0.1/926eca4d4db6/ScoobyGTA-PS4.zip"
+    },
+    {
+      "name": "ScoobyPS4-Resources.zip",
+      "bytes": 552760,
+      "sha256": "af765565055121f8e1dc8f550aa99387fcf373e9a736b71b0e79baf35722fc8b",
+      "url": "https://scoobymenu.cc/console/downloads/gta5/1.0.1/926eca4d4db6/ScoobyPS4-Resources.zip"
+    }
+  ],
+  "minimum_version": "1.0.0",
+  "version_label": "1.0.1 Beta",
+  "validation": {
+    "schema": 1,
+    "game": "gta5",
+    "version": "1.0.1",
+    "bytes": 11356976,
+    "sha256": "926eca4d4db642b95fbe0f3ce45d7334a95013a888ded6bed83d49cccbaf03a4",
+    "source_sha256": "686a763650b15c52e7e363dcac337a9c74238cf3259590e21a438babd7e043fa",
+    "static_checks_passed": true,
+    "host_checks_passed": true,
+    "companions": [
+      {
+        "name": "ScoobyGTA-PS4.zip",
+        "bytes": 5127046,
+        "sha256": "8c78a69a4e4a250224794763ef136fa36055659e03b57532f6915dd24eab71ea"
+      },
+      {
+        "name": "ScoobyPS4-Resources.zip",
+        "bytes": 552760,
+        "sha256": "af765565055121f8e1dc8f550aa99387fcf373e9a736b71b0e79baf35722fc8b"
+      }
+    ],
+    "validation": {
+      "date": "2026-12-04",
+      "app_version": "01.57",
+      "elf_sha256": "b2bf0b59fac33227ef28a50260a1d6f4fcfac15bcc275d52a3245eb6adc30521",
+      "configuration_sha256": "195bb1bc04e5e53fbc12017c31aa86f9172a63274ea8557ce7f101673d582205",
+      "auth_suites": 9,
+      "package_suites": 11,
+      "physical_console": false,
+      "automatic_updates": true,
+      "backup_archives": true
+    },
+    "source_commit": "e4a0d97b29f6c64e06041d5b95a054fe4a8b261d"
+  }
+}

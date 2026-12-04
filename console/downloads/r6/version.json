@@ -3,37 +3,36 @@
   "platform": "ps4",
   "game": "r6",
   "product": "ScoobyR6",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "channel": "beta",
   "title_id": "CUSA01788",
   "app_version": "03.75",
   "stable_release_ready": false,
   "on_console_tested": false,
-  "url": "https://scoobymenu.cc/console/downloads/r6/1.0.4/90e4af91f4c8/ScoobyR6.sprx",
-  "bytes": 5356512,
-  "sha256": "90e4af91f4c86b4c69fe17427ba2ae7461c2d1ddfd11cf64f82efdd9e706b901",
+  "url": "https://scoobymenu.cc/console/downloads/r6/1.0.5/2cecfe02985a/ScoobyR6.sprx",
+  "bytes": 5356992,
+  "sha256": "2cecfe02985af60c3f92afc7f2f43f67d9766496c9861f6a9af273b5e85312a9",
   "resources_url": "https://scoobyp98.github.io/scooby-manager-update/games/r6/downloads/catalog.json",
   "files": [
     {
       "name": "ScoobyR6.sprx",
-      "bytes": 5356512,
-      "sha256": "90e4af91f4c86b4c69fe17427ba2ae7461c2d1ddfd11cf64f82efdd9e706b901",
-      "url": "https://scoobymenu.cc/console/downloads/r6/1.0.4/90e4af91f4c8/ScoobyR6.sprx"
+      "bytes": 5356992,
+      "sha256": "2cecfe02985af60c3f92afc7f2f43f67d9766496c9861f6a9af273b5e85312a9",
+      "url": "https://scoobymenu.cc/console/downloads/r6/1.0.5/2cecfe02985a/ScoobyR6.sprx"
     },
     {
       "name": "ScoobyR6-PS4.zip",
-      "bytes": 2826462,
-      "sha256": "4fbe35ea761c588a5ddf4498aefd3cd6ed19540ef7ddfcc3d0765a4daa134bf1",
-      "url": "https://scoobymenu.cc/console/downloads/r6/1.0.4/90e4af91f4c8/ScoobyR6-PS4.zip"
+      "bytes": 2827692,
+      "sha256": "154a33d2717b161464eea1dd49597f18021a63d22db342d9a5d51eb8aca63db9",
+      "url": "https://scoobymenu.cc/console/downloads/r6/1.0.5/2cecfe02985a/ScoobyR6-PS4.zip"
     },
     {
       "name": "ScoobyPS4-Resources.zip",
       "bytes": 552760,
-      "sha256": "85157ee07e385c5809f4c04255ce9e8c9c7ebc23cac87ecbf13732bab213e4ac",
-      "url": "https://scoobymenu.cc/console/downloads/r6/1.0.4/90e4af91f4c8/ScoobyPS4-Resources.zip"
+      "sha256": "05dc2d84f3dba86dc1d3f76e9e7efd0211c47d2fae0db0e39aa76415496508d5",
+      "url": "https://scoobymenu.cc/console/downloads/r6/1.0.5/2cecfe02985a/ScoobyPS4-Resources.zip"
     }
   ],
   "minimum_version": "1.0.4",
-  "replaces_sha256": "e3071e67cbc14fd2e65e12027b0dec4fc4b2619f0e496739f018d0e727538ad0",
-  "version_label": "1.0.4 Beta"
+  "version_label": "1.0.5 Beta"
 }

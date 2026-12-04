@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "platform": "ps4",
+  "game": "r6",
+  "product": "ScoobyR6",
+  "version": "1.0.5",
+  "channel": "beta",
+  "title_id": "CUSA01788",
+  "app_version": "03.75",
+  "stable_release_ready": false,
+  "on_console_tested": false,
+  "url": "https://scoobymenu.cc/console/downloads/r6/1.0.5/2cecfe02985a/ScoobyR6.sprx",
+  "bytes": 5356992,
+  "sha256": "2cecfe02985af60c3f92afc7f2f43f67d9766496c9861f6a9af273b5e85312a9",
+  "resources_url": "https://scoobyp98.github.io/scooby-manager-update/games/r6/downloads/catalog.json",
+  "files": [
+    {
+      "name": "ScoobyR6.sprx",
+      "bytes": 5356992,
+      "sha256": "2cecfe02985af60c3f92afc7f2f43f67d9766496c9861f6a9af273b5e85312a9",
+      "url": "https://scoobymenu.cc/console/downloads/r6/1.0.5/2cecfe02985a/ScoobyR6.sprx"
+    },
+    {
+      "name": "ScoobyR6-PS4.zip",
+      "bytes": 2827692,
+      "sha256": "154a33d2717b161464eea1dd49597f18021a63d22db342d9a5d51eb8aca63db9",
+      "url": "https://scoobymenu.cc/console/downloads/r6/1.0.5/2cecfe02985a/ScoobyR6-PS4.zip"
+    },
+    {
+      "name": "ScoobyPS4-Resources.zip",
+      "bytes": 552760,
+      "sha256": "05dc2d84f3dba86dc1d3f76e9e7efd0211c47d2fae0db0e39aa76415496508d5",
+      "url": "https://scoobymenu.cc/console/downloads/r6/1.0.5/2cecfe02985a/ScoobyPS4-Resources.zip"
+    }
+  ],
+  "minimum_version": "1.0.4",
+  "version_label": "1.0.5 Beta",
+  "validation": {
+    "schema": 1,
+    "game": "r6",
+    "version": "1.0.5",
+    "bytes": 5356992,
+    "sha256": "2cecfe02985af60c3f92afc7f2f43f67d9766496c9861f6a9af273b5e85312a9",
+    "source_sha256": "f49262e14c3dd0af71842dce7a030dc8d2538e89d648e921f778ce1264e23f86",
+    "static_checks_passed": true,
+    "host_checks_passed": true,
+    "companions": [
+      {
+        "name": "ScoobyR6-PS4.zip",
+        "bytes": 2827692,
+        "sha256": "154a33d2717b161464eea1dd49597f18021a63d22db342d9a5d51eb8aca63db9"
+      },
+      {
+        "name": "ScoobyPS4-Resources.zip",
+        "bytes": 552760,
+        "sha256": "05dc2d84f3dba86dc1d3f76e9e7efd0211c47d2fae0db0e39aa76415496508d5"
+      }
+    ],
+    "validation": {
+      "date": "2026-12-04",
+      "app_version": "03.75",
+      "elf_sha256": "4d40a934cb361399da32c2e051e92966807d4b1be5a6d1fe7fa20d8da7ec892a",
+      "configuration_sha256": "b09edf4b69cad7154f84d440e3232d692af3923ad90047ea3580e817713d7b50",
+      "auth_suites": 9,
+      "package_suites": 11,
+      "physical_console": false,
+      "automatic_updates": true,
+      "backup_archives": true
+    },
+    "source_commit": "e4a0d97b29f6c64e06041d5b95a054fe4a8b261d"
+  }
+}
